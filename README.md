@@ -10,7 +10,7 @@ Hebrew RTL static site. Every NBA player on the current injury report, filter by
 
 ## Sources
 - ESPN injury feed: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries (reachable only from the browser, not from the shell).
-- Injury news on X: x.com/UnderdogNBA and x.com/NBAInjuryAlert (Sagi added both, 2026-12-05). News reports, not team statements unless they quote the team.
+- Injury news on X: x.com/ShamsCharania, x.com/Rotowirenba, x.com/UnderdogNBA and x.com/NBAInjuryAlert (Sagi added them, 2026-12-05). News reports, not team statements unless they quote the team.
 - Dr. Ribu Thomas: x.com/Ribu18 (needs a logged-in X session in Chrome "Browser 1"). Search: from:Ribu18 🏀 since:<date>.
 - Team official sites and X accounts: to be added to the daily update.
 

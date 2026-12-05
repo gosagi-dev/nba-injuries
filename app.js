@@ -16,7 +16,7 @@ he:{skip:'דלג לתוכן הראשי',title:'פציעות NBA',intro:'כל ה�
  measured:'חזרות שנמדדו',inr:'בטווח הצפי',late:'מאוחר מהצפי',early:'מוקדם מהצפי',estAct:(e,a)=>`צפי ${e} ימים · בפועל ${a}`,
  pos:{G:'גארד',F:'פורוורד',C:'סנטר'},since:n=>`(לפני ${n} ימים)`,notpub:'לא פורסם',club:'הקבוצה',official:'רשמי',noclub:'לא נמצאה הודעה רשמית עם צפי',nopost:'לא נמצא פוסט',topost:d=>`לפוסט (${d})`,
  details:'פרטים',lastupd:'עדכון אחרון',links:'קישורים',espncard:'כרטיס שחקן ב-ESPN',hist:'היסטוריית פציעות',nohist:'עדיין אין פציעות קודמות שמורות לשחקן הזה.',hFrom:'נפצע',hEnd:'חזר',hDays:'ימים',hurtAt:'נפצע',close:'סגור',loc:l=>`מיקום הפציעה: ${l}`,
- src:'<b>מקורות:</b> דוח הפציעות של ESPN (סטטוס, סוג הפציעה וצפי חזרה), הודעות הקבוצות כפי שדווחו, והפוסטים של Dr. Ribu Thomas PT, DPT (<a href="https://x.com/Ribu18">Ribu18 ב-X</a>), עם קישור לכל פוסט, ודיווחי הפציעות של <a href="https://x.com/UnderdogNBA">Underdog NBA</a> ו-<a href="https://x.com/NBAInjuryAlert">NBA Injury Alert</a> ב-X. "חזרה צפויה" היא הערכה של ESPN ולא הודעה רשמית. ההערות של Ribu18 הן הערכות שלו.',
+ src:'<b>מקורות:</b> דוח הפציעות של ESPN (סטטוס, סוג הפציעה וצפי חזרה), הודעות הקבוצות כפי שדווחו, והפוסטים של Dr. Ribu Thomas PT, DPT (<a href="https://x.com/Ribu18">Ribu18 ב-X</a>), עם קישור לכל פוסט, ודיווחי הפציעות של <a href="https://x.com/ShamsCharania">Shams Charania</a>, <a href="https://x.com/Rotowirenba">RotoWire NBA</a>, <a href="https://x.com/UnderdogNBA">Underdog NBA</a> ו-<a href="https://x.com/NBAInjuryAlert">NBA Injury Alert</a> ב-X. "חזרה צפויה" היא הערכה של ESPN ולא הודעה רשמית. ההערות של Ribu18 הן הערכות שלו.',
  back:'חזרה לכל הקבוצות',regsel:r=>`מוצגים רק פצועים ב${r}.`,regall:'הצג את כל הגוף',clearall:'נקה הכל',pick:'בחר קבוצה',picksub:'לחיצה על סמל פותחת את דף הפציעות של הקבוצה. המספר האדום: כמה שחקנים בדוח הפציעות עכשיו.',squad:'השחקנים הפצועים',squadsub:'לחיצה על שחקן פותחת את כל הפרטים ומראה על הדמות איפה הפציעה.',injN:n=>n?`${n} פצועים`:'אין פצועים',teamTitle:n=>`פציעות ${n}`,
  a11y:'<b>נגישות:</b> האתר שואף לעמוד בתקן WCAG 2.1 ברמה AA. אפשר לנווט במקלדת (Tab, Enter, Esc).'},
 en:{skip:'Skip to main content',title:'NBA Injuries',intro:'Every player on the injury report, when they are expected back, and what the team, ESPN and Dr. Ribu Thomas said.',asof:d=>`Data as of ${d}.`,
@@ -30,7 +30,7 @@ en:{skip:'Skip to main content',title:'NBA Injuries',intro:'Every player on the 
  measured:'Returns measured',inr:'Within estimate',late:'Later than estimate',early:'Earlier than estimate',estAct:(e,a)=>`estimate ${e} days · actual ${a}`,
  pos:{G:'Guard',F:'Forward',C:'Center'},since:n=>`(${n} days ago)`,notpub:'Not published',club:'Team',official:'Official',noclub:'No official statement with a timeline found',nopost:'No post found',topost:d=>`to the post (${d})`,
  details:'Details',lastupd:'Last update',links:'Links',espncard:'ESPN player card',hist:'Injury history',nohist:'No earlier injuries saved for this player yet.',hFrom:'Injured',hEnd:'Returned',hDays:'Days',hurtAt:'Injured',close:'Close',loc:l=>`Injury location: ${l}`,
- src:'<b>Sources:</b> the ESPN injury report (status, injury type and expected return), team statements as reported, and posts by Dr. Ribu Thomas PT, DPT (<a href="https://x.com/Ribu18">Ribu18 on X</a>), with a link to each post, and injury news from <a href="https://x.com/UnderdogNBA">Underdog NBA</a> and <a href="https://x.com/NBAInjuryAlert">NBA Injury Alert</a> on X. "Expected return" is an ESPN estimate, not an official statement. Ribu18 notes are his own estimates.',
+ src:'<b>Sources:</b> the ESPN injury report (status, injury type and expected return), team statements as reported, and posts by Dr. Ribu Thomas PT, DPT (<a href="https://x.com/Ribu18">Ribu18 on X</a>), with a link to each post, and injury news from <a href="https://x.com/ShamsCharania">Shams Charania</a>, <a href="https://x.com/Rotowirenba">RotoWire NBA</a>, <a href="https://x.com/UnderdogNBA">Underdog NBA</a> and <a href="https://x.com/NBAInjuryAlert">NBA Injury Alert</a> on X. "Expected return" is an ESPN estimate, not an official statement. Ribu18 notes are his own estimates.',
  back:'Back to all teams',regsel:r=>`Showing only ${r} injuries.`,regall:'Show whole body',clearall:'Clear all',pick:'Pick a team',picksub:'Click a logo to open that team\'s injury page. The red number: players on the injury report now.',squad:'Injured players',squadsub:'Click a player for full details and to see the injury on the figure.',injN:n=>n?`${n} injured`:'No injuries',teamTitle:n=>`${n} injuries`,
  a11y:'<b>Accessibility:</b> the site aims to meet WCAG 2.1 level AA. Keyboard navigation works (Tab, Enter, Esc).'}};
 let LANG = 'he';
@@ -100,7 +100,18 @@ function badge(ab, cls=''){
 }
 /* player figure: a bobblehead toy in team colours, initials on the chest, injury spot on the body */
 const initials = n => n.replace(/\b(Jr|Sr|II|III|IV)\.?$/,'').split(/[\s-]+/).filter(Boolean).map(w => w[0]).slice(0,2).join('').toUpperCase();
+const DREG = {head:[110,90],shoulder:[67,170],hand:[56,269],back:[96,202],ribs:[128,211],abdomen:[110,224],hip:[85,251],groin:[110,269],hamstring:[92,287],knee:[85,323],calf:[84,340],leg:[84,340],ankle:[84,361],achilles:[85,356],foot:[74,385]};
 function doll(p, i, big){
+  if ((window.NBA_DATA.skin||{})[p.id]){
+    const k = i ? reg(i.type) : 'other'; let spot = '';
+    if (i && DREG[k]){
+      let [sx,sy] = DREG[k];
+      if (sx !== 110 && i.side === 'Left') sx = Math.max(sx, 220-sx);
+      if (sx !== 110 && i.side === 'Right') sx = Math.min(sx, 220-sx);
+      spot = `<g class="spot ${i.status==='Out'?'':'dtd'}"><circle class="ring" cx="${sx}" cy="${sy}" r="13"/><circle cx="${sx}" cy="${sy}" r="9"/></g>` + (big ? `<text class="spotl" x="${sx > 110 ? sx - 18 : sx + 18}" y="${sy}" text-anchor="${sx > 110 ? 'end' : 'start'}">${esc(rName(k))}</text>` : '');
+    }
+    return `<svg class="doll photo ${big?'big':''}" viewBox="0 0 220 430" role="img" aria-label="${esc(p.n)}${i ? ', ' + esc(t('loc', rName(k))) : ''}"><ellipse cx="110" cy="424" rx="64" ry="6" class="shadow"/><image href="dolls/${p.id}.webp" x="0" y="0" width="220" height="430"/>${spot}</svg>`;
+  }
   const sk = (window.NBA_DATA.skin||{})[p.id];
   const x = TEAMS[p.team] || {c:'#444', a:'#ccc'}, c = x.c, a = (x.a.toLowerCase() === c.toLowerCase()) ? '#fff' : x.a, ink = onC(c);
   const hurtNow = i && !i.end && i.status === 'Out';
