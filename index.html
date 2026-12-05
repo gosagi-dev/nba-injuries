@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>פציעות NBA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">דלג לתוכן הראשי</a>
+<header class="top band">
+  <div class="wrap tophead">
+    <div class="ttl">
+      <div class="langs" role="group" aria-label="שפה / Language">
+        <button type="button" class="flag" data-lang="he" aria-pressed="true" title="עברית"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="2" width="30" height="3" fill="#0038b8"/><rect y="15" width="30" height="3" fill="#0038b8"/><path d="M15 6.2l3.3 5.7h-6.6zM15 13.8l-3.3-5.7h6.6z" fill="none" stroke="#0038b8" stroke-width=".9"/></svg><span>עברית</span></button>
+        <button type="button" class="flag" data-lang="en" aria-pressed="false" title="English"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#b22234"/><path d="M0 2.3h30M0 5.4h30M0 8.5h30M0 11.6h30M0 14.7h30M0 17.8h30" stroke="#fff" stroke-width="1.55"/><rect width="13" height="10.8" fill="#3c3b6e"/><g fill="#fff"><circle cx="2.5" cy="2.2" r=".6"/><circle cx="6.5" cy="2.2" r=".6"/><circle cx="10.5" cy="2.2" r=".6"/><circle cx="4.5" cy="4.6" r=".6"/><circle cx="8.5" cy="4.6" r=".6"/><circle cx="2.5" cy="7" r=".6"/><circle cx="6.5" cy="7" r=".6"/><circle cx="10.5" cy="7" r=".6"/><circle cx="4.5" cy="9.2" r=".6"/><circle cx="8.5" cy="9.2" r=".6"/></g></svg><span>English</span></button>
+      </div>
+      <a class="back" href="#" id="back" hidden><span class="arr" aria-hidden="true">→</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" fill="currentColor"/></svg><span data-t="back">חזרה לכל הקבוצות</span></a>
+      <div class="hrow"><span id="hbadge"></span><h1 id="h1">פציעות NBA</h1></div>
+      <p class="sub"><span data-t="intro"></span> <span id="upd"></span></p>
+    </div>
+    <div class="kpis" id="kpis"></div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="band home" id="home">
+    <div class="wrap">
+      <h2 data-t="pick">בחר קבוצה</h2>
+      <p class="mut" data-t="picksub"></p>
+      <div class="badges" id="badges"></div>
+    </div>
+  </section>
+
+  <section class="band board">
+    <div class="wrap boardgrid">
+      <figure class="bodybox" aria-labelledby="bodyh">
+        <figcaption><h2 id="bodyh" data-t="where">איפה הם נפצעו</h2><p class="mut" id="bodysub"></p></figcaption>
+        <div class="bodyfig"><svg id="body" viewBox="0 0 220 430" role="img"></svg></div>
+        <div class="regclear" id="regclear" hidden></div>
+        <ul class="regions" id="regions"></ul>
+      </figure>
+
+      <div class="listbox">
+        <div class="tools">
+                    <label class="fld grow"><span data-t="search">חיפוש</span><input id="q" type="search" autocomplete="off"></label>
+          <div class="chips" id="status" role="group"></div>
+          <label class="fld"><span data-t="sort">מיון</span><select id="sort"></select></label>
+        </div>
+        <div class="active" id="active"></div>
+        <div class="scroll tablewrap">
+          <table class="inj stack" id="list">
+            <thead><tr><th scope="col" data-t="player">שחקן</th><th scope="col" data-t="injury">פציעה</th><th scope="col" data-t="status">סטטוס</th><th scope="col" data-t="ret">חזרה צפויה</th><th scope="col">Ribu18</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="empty" id="empty" hidden data-t="none">אין שחקנים שמתאימים לסינון.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dolls" id="dollsec" hidden>
+    <div class="wrap">
+      <h2 data-t="squad">השחקנים שנפצעו</h2>
+      <p class="mut" data-t="squadsub"></p>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <section class="band returns">
+    <div class="wrap">
+      <h2 id="reth"></h2>
+      <p class="mut" data-t="retsub"></p>
+      <div class="cal" id="cal"></div>
+    </div>
+  </section>
+
+  <section class="band dash">
+    <div class="wrap">
+      <h2 data-t="dash">מה נאמר ומה קרה בפועל</h2>
+      <p class="mut" data-t="dashsub"></p>
+      <div id="dash"></div>
+    </div>
+  </section>
+</main>
+<a class="fab" href="#" id="fab" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" fill="currentColor"/></svg><span data-t="back">חזרה לכל הקבוצות</span></a>
+
+<footer class="band foot">
+  <div class="wrap">
+    <p data-t="src"></p>
+    <p data-t="a11y"></p>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dname">
+  <div class="dhead" id="dhead"><button type="button" class="x" id="dx">✕</button><h2 id="dname"></h2><p id="dsub"></p></div>
+  <div class="dbody" id="dbody"></div>
+</dialog>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

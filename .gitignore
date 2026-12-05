@@ -1,0 +1,5 @@
+reports/
+reports.zip
+_tmp/
+*.png
+.DS_Store
