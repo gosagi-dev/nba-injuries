@@ -14,7 +14,7 @@ he:{skip:'דלג לתוכן הראשי',title:'פציעות NBA',intro:'כל ה�
  reth:n=>`${n} שחקנים צפויים לחזור ב-60 הימים הקרובים`,retsub:'לפי הצפי של ESPN. כל פס מתחיל היום ונגמר בתאריך החזרה הצפוי.',noret:'אין שחקנים עם צפי חזרה בטווח הזה.',days:n=>`${n} ימים`,calAria:(n,d)=>`${n}, חזרה צפויה ${d}`,
  dash:'מה נאמר ומה קרה בפועל',dashsub:'לכל פציעה משמעותית מ-3 השנים האחרונות: הצפי הראשון שפורסם ב-X (Shams, RotoWire, Underdog, NBA Injury Alert) מול היום שבו השחקן חזר בפועל לפי דוחות הפציעות הרשמיים של ה-NBA. סבילות של 10%.',h3:(n,c)=>`${n}: היסטוריית פציעות של 3 שנים (${c})`,h3all:c=>`היסטוריית פציעות של 3 שנים (${c})`,h3sub:'מתוך דוחות הפציעות הרשמיים של ה-NBA מאוקטובר 2023. מוצגות פציעות שבגללן שחקן החמיץ לפחות משחק אחד. לחיצה על שורה פותחת את השחקן.',allseas:'כל העונות',gms:'משחקים שהוחמצו',said:'מה נאמר',stillout:'עדיין בחוץ',more:n=>`הצג עוד ${n}`,teamc:'קבוצה',kinds:{season:'עד סוף העונה',indef:'ללא הגבלת זמן',reeval:'בדיקה חוזרת אחרי',min:'לפחות'},dashNone:'אין עדיין השוואות לקבוצה הזו.',h3none:'אין פציעות שמורות לקבוצה הזו בתקופה הזו.',ofq:'מתוך פוסט ב-X',seasonEnd:'עד סוף העונה',dashEmpty:d=>`המעקב התחיל ב-${d}. עדיין אין שחקן שחזר מאז. השורות יופיעו כאן אוטומטית כשהעדכון היומי ירשום חזרה.`,
  measured:'חזרות שנמדדו',inr:'בטווח הצפי',late:'מאוחר מהצפי',early:'מוקדם מהצפי',estAct:(e,a)=>`צפי ${e} ימים · בפועל ${a}`,
- pos:{G:'גארד',F:'פורוורד',C:'סנטר'},since:n=>`(לפני ${n} ימים)`,notpub:'לא פורסם',club:'הקבוצה',official:'רשמי',noclub:'לא נמצאה הודעה רשמית עם צפי',nopost:'לא נמצא פוסט',topost:d=>`לפוסט (${d})`,
+ pos:{G:'גארד',F:'פורוורד',C:'סנטר'},since:n=>`(לפני ${n} ימים)`,notpub:'לא פורסם',club:'הקבוצה',official:'רשמי',noclub:'לא נמצאה הודעה רשמית עם צפי',nopost:'לא נמצא פוסט',backr:'חזרו לשחק לאחרונה',xh:n=>`דיווחים ב-<bdi>X</bdi> (${n})`,xnone:'לא נמצאו דיווחים ב-X על הפציעה הזו מהחשבונות שבמעקב.',xcol:'דיווחים ב-X',xmore:n=>`עוד ${n} דיווחים`,topost:d=>`לפוסט (${d})`,
  details:'פרטים',lastupd:'עדכון אחרון',links:'קישורים',espncard:'כרטיס שחקן ב-ESPN',hist:'היסטוריית פציעות',nohist:'עדיין אין פציעות קודמות שמורות לשחקן הזה.',hFrom:'נפצע',hEnd:'חזר',hDays:'ימים',hurtAt:'נפצע',close:'סגור',loc:l=>`מיקום הפציעה: ${l}`,
  src:'<b>מקורות:</b> דוח הפציעות של ESPN (סטטוס, סוג הפציעה וצפי חזרה), הודעות הקבוצות כפי שדווחו, והפוסטים של Dr. Ribu Thomas PT, DPT (<a href="https://x.com/Ribu18">Ribu18 ב-X</a>), עם קישור לכל פוסט, ודיווחי הפציעות של <a href="https://x.com/ShamsCharania">Shams Charania</a>, <a href="https://x.com/Rotowirenba">RotoWire NBA</a>, <a href="https://x.com/UnderdogNBA">Underdog NBA</a> ו-<a href="https://x.com/NBAInjuryAlert">NBA Injury Alert</a> ב-X. "חזרה צפויה" היא הערכה של ESPN ולא הודעה רשמית. ההערות של Ribu18 הן הערכות שלו.',
  back:'חזרה לכל הקבוצות',regsel:r=>`מוצגים רק פצועים ב${r}.`,regall:'הצג את כל הגוף',clearall:'נקה הכל',pick:'בחר קבוצה',picksub:'לחיצה על סמל פותחת את דף הפציעות של הקבוצה. המספר האדום: כמה שחקנים בדוח הפציעות עכשיו.',squad:'השחקנים הפצועים',squadsub:'לחיצה על שחקן פותחת את כל הפרטים ומראה על הדמות איפה הפציעה.',injN:n=>n?`${n} פצועים`:'אין פצועים',teamTitle:n=>`פציעות ${n}`,
@@ -28,7 +28,7 @@ en:{skip:'Skip to main content',title:'NBA Injuries',intro:'Every player on the 
  reth:n=>`${n} players expected back in the next 60 days`,retsub:'Based on the ESPN estimate. Each bar starts today and ends on the expected return date.',noret:'No players with an expected return in this range.',days:n=>`${n} days`,calAria:(n,d)=>`${n}, expected back ${d}`,
  dash:'What was said vs. what happened',dashsub:'For every major injury of the last 3 years: the first timeline posted on X (Shams, RotoWire, Underdog, NBA Injury Alert) against the day the player actually returned, from the official NBA injury reports. 10% tolerance.',h3:(n,c)=>`${n}: 3-year injury history (${c})`,h3all:c=>`3-year injury history (${c})`,h3sub:'From the official NBA injury reports since October 2023. Shows injuries that cost a player at least one game. Click a row to open the player.',allseas:'All seasons',gms:'Games missed',said:'What was said',stillout:'Still out',more:n=>`Show ${n} more`,teamc:'Team',kinds:{season:'rest of season',indef:'indefinitely',reeval:'re-evaluated after',min:'at least'},dashNone:'No comparisons for this team yet.',h3none:'No saved injuries for this team in this period.',ofq:'from a post on X',seasonEnd:'rest of season',dashEmpty:d=>`Tracking started on ${d}. No player has returned since. Rows appear here automatically when the daily update records a return.`,
  measured:'Returns measured',inr:'Within estimate',late:'Later than estimate',early:'Earlier than estimate',estAct:(e,a)=>`estimate ${e} days · actual ${a}`,
- pos:{G:'Guard',F:'Forward',C:'Center'},since:n=>`(${n} days ago)`,notpub:'Not published',club:'Team',official:'Official',noclub:'No official statement with a timeline found',nopost:'No post found',topost:d=>`to the post (${d})`,
+ pos:{G:'Guard',F:'Forward',C:'Center'},since:n=>`(${n} days ago)`,notpub:'Not published',club:'Team',official:'Official',noclub:'No official statement with a timeline found',nopost:'No post found',backr:'Recently back on court',xh:n=>`Reports on X (${n})`,xnone:'No reports on X about this injury from the followed accounts.',xcol:'Reports on X',xmore:n=>`${n} more reports`,topost:d=>`to the post (${d})`,
  details:'Details',lastupd:'Last update',links:'Links',espncard:'ESPN player card',hist:'Injury history',nohist:'No earlier injuries saved for this player yet.',hFrom:'Injured',hEnd:'Returned',hDays:'Days',hurtAt:'Injured',close:'Close',loc:l=>`Injury location: ${l}`,
  src:'<b>Sources:</b> the ESPN injury report (status, injury type and expected return), team statements as reported, and posts by Dr. Ribu Thomas PT, DPT (<a href="https://x.com/Ribu18">Ribu18 on X</a>), with a link to each post, and injury news from <a href="https://x.com/ShamsCharania">Shams Charania</a>, <a href="https://x.com/Rotowirenba">RotoWire NBA</a>, <a href="https://x.com/UnderdogNBA">Underdog NBA</a> and <a href="https://x.com/NBAInjuryAlert">NBA Injury Alert</a> on X. "Expected return" is an ESPN estimate, not an official statement. Ribu18 notes are his own estimates.',
  back:'Back to all teams',regsel:r=>`Showing only ${r} injuries.`,regall:'Show whole body',clearall:'Clear all',pick:'Pick a team',picksub:'Click a logo to open that team\'s injury page. The red number: players on the injury report now.',squad:'Injured players',squadsub:'Click a player for full details and to see the injury on the figure.',injN:n=>n?`${n} injured`:'No injuries',teamTitle:n=>`${n} injuries`,
@@ -38,7 +38,7 @@ try { LANG = localStorage.getItem('nba-lang') === 'en' ? 'en' : 'he'; } catch (e
 const t = (k, ...a) => { const v = STR[LANG][k]; return typeof v === 'function' ? v(...a) : v; };
 
 /* ---------- injury words ---------- */
-const TYPE_HE = {Head:'ראש',Knee:'ברך',Ankle:'קרסול',Hamstring:'ירך אחורית',Foot:'כף רגל',Shoulder:'כתף',Calf:'שוק',Achilles:'גיד אכילס',Toe:'בוהן',Back:'גב',Illness:'מחלה',Hand:'כף יד',Leg:'רגל',Heel:'עקב',Thumb:'אגודל',Abdomen:'בטן',Groin:'מפשעה',Ribs:'צלעות',"Coach's Decision":'החלטת מאמן',Concussion:'זעזוע מוח',Undisclosed:'לא נמסר',Hip:'אגן',Suspension:'הרחקה',Wrist:'שורש כף היד',Elbow:'מרפק',Neck:'צוואר',Quadriceps:'ירך קדמית',Thigh:'ירך',Eye:'עין',Face:'פנים',Finger:'אצבע',Chest:'חזה',Rest:'מנוחה',Personal:'סיבה אישית'};
+const TYPE_HE = {Head:'ראש',Knee:'ברך',Ankle:'קרסול',Hamstring:'ירך אחורית',Foot:'כף רגל',Shoulder:'כתף',Calf:'שוק',Achilles:'גיד אכילס',Toe:'בוהן',Back:'גב',Illness:'מחלה',Hand:'כף יד',Leg:'רגל',Heel:'עקב',Thumb:'אגודל',Abdomen:'בטן',Groin:'מפשעה',Ribs:'צלעות',"Coach's Decision":'החלטת מאמן',Concussion:'זעזוע מוח',Undisclosed:'לא נמסר',Hip:'אגן',Suspension:'הרחקה',Wrist:'שורש כף היד',Elbow:'מרפק',Neck:'צוואר',Quadriceps:'ירך קדמית',Thigh:'ירך',Eye:'עין',Face:'פנים',Finger:'אצבע',Chest:'חזה',Rest:'מנוחה',Personal:'סיבה אישית',Oblique:'שריר בטן צידי',"Not Injury Related":'לא קשור לפציעה'};
 const DET_HE = {Bruise:'חבלה',Strain:'מתיחה',Fracture:'שבר',Soreness:'כאבים',Surgery:'ניתוח',Sprain:'נקע',Inflammation:'דלקת',Tendinitis:'דלקת בגיד',Spasms:'עוויתות',Tear:'קרע','Pinched Nerve':'עצב לחוץ','Stress reaction':'תגובת עומס','Herniated disc':'פריצת דיסק','Plantar fasciitis':'דלקת בפסיה הפלנטרית',Contusion:'חבלה',Dislocation:'פריקה',Tightness:'תפיסה','Not Specified':''};
 const SIDE = {he:{Left:'שמאל',Right:'ימין'},en:{Left:'left',Right:'right'}};
 const STATUS = {'Out':['out','out'],'Day-To-Day':['dtd','dtd'],'Suspension':['susp','oth']};
@@ -215,6 +215,21 @@ const retCell = i => {
 const stChip = s => { const v = STATUS[s] || [null,'oth']; return `<span class="st ${v[1]}">${esc(v[0] ? t(v[0]) : s)}</span>`; };
 const teamTag = ab => `<span class="tm"><i style="background:${TEAMS[ab]?.c||'#888'}"></i>${esc(tName(ab))}</span>`;
 
+/* reports on X about the current injury, from the followed accounts */
+const XP = D.xp || {};
+const XS = {ShamsCharania:['Shams','s-sh'], RotoWireNBA:['RotoWire','s-rw'], UnderdogNBA:['Underdog','s-ud'], Ribu18:['Ribu18','s-rb'], NBAInjuryAlert:['Injury Alert','s-ia']};
+const xSrc = h => XS[h] || [t('official'), 's-tm'];
+const xCell = p => { const L = XP[p.id] || []; if (!L.length && !p.c.rb) return '<span class="mut">—</span>';
+  const hs = [...new Set(L.map(x => x[1]))]; if (p.c.rb && !hs.includes('Ribu18')) hs.push('Ribu18');
+  return `<span class="xc"><b>${Math.max(L.length, 1)}</b> ${hs.slice(0,4).map(h => `<span class="src ${xSrc(h)[1]}">${esc(xSrc(h)[0])}</span>`).join('')}</span>`; };
+function xList(id){
+  const L = XP[id] || [];
+  if (!L.length) return `<div class="xr"><h3>${t('xh', 0)}</h3><p class="mut">${t('xnone')}</p></div>`;
+  const it = x => `<li><div><span class="src ${xSrc(x[1])[1]}">${esc(xSrc(x[1])[0])}</span><small class="mut" dir="ltr">@${esc(x[1])}</small><small class="mut">${fmt(x[0])}</small><a href="https://x.com${esc(x[3])}" target="_blank" rel="noopener">${LANG==='he' ? 'לפוסט ↗' : 'Open post ↗'}</a></div><p lang="en" dir="ltr">${esc(x[2].length > 260 ? x[2].slice(0,257) + '…' : x[2])}</p></li>`;
+  return `<div class="xr"><h3>${t('xh', L.length)}</h3><ul>${L.slice(0,5).map(it).join('')}</ul>` +
+    (L.length > 5 ? `<details><summary>${t('xmore', L.length - 5)}</summary><ul>${L.slice(5).map(it).join('')}</ul></details>` : '') + '</div>';
+}
+
 function renderList(){
   const L = filtered();
   $('#list tbody').innerHTML = L.map(p => `<tr data-id="${esc(p.id)}" tabindex="0" role="button" aria-label="${esc(t('open', p.n))}">
@@ -222,7 +237,7 @@ function renderList(){
     <td data-l="${t('injury')}">${esc(typeTxt(p.c))}</td>
     <td data-l="${t('status')}">${stChip(p.c.status)}</td>
     <td data-l="${t('ret')}">${retCell(p.c)}</td>
-    <td data-l="Ribu18">${p.c.rb ? `<span class="rb">${t('has')}</span>` : '<span class="mut">—</span>'}</td></tr>`).join('');
+    <td data-l="${t('xcol')}">${xCell(p)}</td></tr>`).join('');
   $('#empty').hidden = L.length > 0;
   const act = [];
   if (st.region) act.push(['region', rName(st.region)]);
@@ -230,6 +245,8 @@ function renderList(){
   if (st.status !== 'all') act.push(['status', t(STATUS[st.status][0])]);
   if (act.length > 1) act.push(['all', t('clearall')]);
   $('#active').innerHTML = `<span class="mut">${t('players', L.length)}${act.length ? ' ·' : ''}</span>` + act.map(([k,l]) => `<button type="button" data-clear="${k}" aria-label="${esc(t('remove', l))}">${esc(l)} ✕</button>`).join('');
+  const B = D.players.filter(p => (!st.team || p.team === st.team) && !cur(p) && p.inj.length && p.inj[0].end && days(p.inj[0].end, TODAY) <= 7);
+  $('#active').innerHTML += B.length ? `<div class="backr">✅ ${t('backr')}: ${B.map(p => `<button type="button" class="lnk" data-pid="${esc(p.id)}"><bdi>${esc(p.n)}</bdi></button> <small class="mut">(${fmt(p.inj[0].end)})</small>`).join(', ')}</div>` : '';
 }
 
 
@@ -297,6 +314,7 @@ function show(id){
     ${row(t('lastupd'), fmt(i.upd))}
     ${row(t('links'), `<a href="https://www.espn.com/nba/player/_/id/${esc(p.id)}">${t('espncard')}</a>`)}
   </dl></div>
+  ${xList(p.id)}
   ${histTable(past)}`;
   if (!dlg.open) dlg.showModal();
 }
