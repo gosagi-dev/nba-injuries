@@ -12,7 +12,7 @@ he:{skip:'דלג לתוכן הראשי',title:'פציעות NBA',intro:'כל ה�
  player:'שחקן',injury:'פציעה',status:'סטטוס',ret:'חזרה צפויה',has:'יש הערכה',none:'אין שחקנים שמתאימים לסינון.',unknown:'לא ידוע',past:'הצפי עבר',today:'היום',inN:n=>`עוד ${n} ימים`,
  byteam:'פצועים לפי קבוצה',byteamsub:'לחיצה על קבוצה מסננת את הרשימה למעלה. אדום: בחוץ. צהוב: מעקב יומיומי.',tAria:(t,o,d)=>`${t}: ${o} בחוץ, ${d} מעקב יומיומי`,
  reth:n=>`${n} שחקנים צפויים לחזור ב-60 הימים הקרובים`,retsub:'לפי הצפי של ESPN. כל פס מתחיל היום ונגמר בתאריך החזרה הצפוי.',noret:'אין שחקנים עם צפי חזרה בטווח הזה.',days:n=>`${n} ימים`,calAria:(n,d)=>`${n}, חזרה צפויה ${d}`,
- dash:'מה נאמר ומה קרה בפועל',dashsub:'כששחקן חוזר, האתר משווה את הצפי הראשון שנרשם לתאריך החזרה בפועל. סבילות של 10%.',dashEmpty:d=>`המעקב התחיל ב-${d}. עדיין אין שחקן שחזר מאז. השורות יופיעו כאן אוטומטית כשהעדכון היומי ירשום חזרה.`,
+ dash:'מה נאמר ומה קרה בפועל',dashsub:'לכל פציעה משמעותית מ-3 השנים האחרונות: הצפי הראשון שפורסם ב-X (Shams, RotoWire, Underdog, NBA Injury Alert) מול היום שבו השחקן חזר בפועל לפי דוחות הפציעות הרשמיים של ה-NBA. סבילות של 10%.',h3:(n,c)=>`${n}: היסטוריית פציעות של 3 שנים (${c})`,h3all:c=>`היסטוריית פציעות של 3 שנים (${c})`,h3sub:'מתוך דוחות הפציעות הרשמיים של ה-NBA מאוקטובר 2023. מוצגות פציעות שבגללן שחקן החמיץ לפחות משחק אחד. לחיצה על שורה פותחת את השחקן.',allseas:'כל העונות',gms:'משחקים שהוחמצו',said:'מה נאמר',stillout:'עדיין בחוץ',more:n=>`הצג עוד ${n}`,teamc:'קבוצה',kinds:{season:'עד סוף העונה',indef:'ללא הגבלת זמן',reeval:'בדיקה חוזרת אחרי',min:'לפחות'},dashNone:'אין עדיין השוואות לקבוצה הזו.',h3none:'אין פציעות שמורות לקבוצה הזו בתקופה הזו.',ofq:'מתוך פוסט ב-X',seasonEnd:'עד סוף העונה',dashEmpty:d=>`המעקב התחיל ב-${d}. עדיין אין שחקן שחזר מאז. השורות יופיעו כאן אוטומטית כשהעדכון היומי ירשום חזרה.`,
  measured:'חזרות שנמדדו',inr:'בטווח הצפי',late:'מאוחר מהצפי',early:'מוקדם מהצפי',estAct:(e,a)=>`צפי ${e} ימים · בפועל ${a}`,
  pos:{G:'גארד',F:'פורוורד',C:'סנטר'},since:n=>`(לפני ${n} ימים)`,notpub:'לא פורסם',club:'הקבוצה',official:'רשמי',noclub:'לא נמצאה הודעה רשמית עם צפי',nopost:'לא נמצא פוסט',topost:d=>`לפוסט (${d})`,
  details:'פרטים',lastupd:'עדכון אחרון',links:'קישורים',espncard:'כרטיס שחקן ב-ESPN',hist:'היסטוריית פציעות',nohist:'עדיין אין פציעות קודמות שמורות לשחקן הזה.',hFrom:'נפצע',hEnd:'חזר',hDays:'ימים',hurtAt:'נפצע',close:'סגור',loc:l=>`מיקום הפציעה: ${l}`,
@@ -26,7 +26,7 @@ en:{skip:'Skip to main content',title:'NBA Injuries',intro:'Every player on the 
  player:'Player',injury:'Injury',status:'Status',ret:'Expected return',has:'Has estimate',none:'No players match the filters.',unknown:'Unknown',past:'Past due',today:'Today',inN:n=>`in ${n} days`,
  byteam:'Injured by team',byteamsub:'Click a team to filter the list above. Red: out. Yellow: day-to-day.',tAria:(t,o,d)=>`${t}: ${o} out, ${d} day-to-day`,
  reth:n=>`${n} players expected back in the next 60 days`,retsub:'Based on the ESPN estimate. Each bar starts today and ends on the expected return date.',noret:'No players with an expected return in this range.',days:n=>`${n} days`,calAria:(n,d)=>`${n}, expected back ${d}`,
- dash:'What was said vs. what happened',dashsub:'When a player returns, the site compares the first recorded estimate with the actual return date. 10% tolerance.',dashEmpty:d=>`Tracking started on ${d}. No player has returned since. Rows appear here automatically when the daily update records a return.`,
+ dash:'What was said vs. what happened',dashsub:'For every major injury of the last 3 years: the first timeline posted on X (Shams, RotoWire, Underdog, NBA Injury Alert) against the day the player actually returned, from the official NBA injury reports. 10% tolerance.',h3:(n,c)=>`${n}: 3-year injury history (${c})`,h3all:c=>`3-year injury history (${c})`,h3sub:'From the official NBA injury reports since October 2023. Shows injuries that cost a player at least one game. Click a row to open the player.',allseas:'All seasons',gms:'Games missed',said:'What was said',stillout:'Still out',more:n=>`Show ${n} more`,teamc:'Team',kinds:{season:'rest of season',indef:'indefinitely',reeval:'re-evaluated after',min:'at least'},dashNone:'No comparisons for this team yet.',h3none:'No saved injuries for this team in this period.',ofq:'from a post on X',seasonEnd:'rest of season',dashEmpty:d=>`Tracking started on ${d}. No player has returned since. Rows appear here automatically when the daily update records a return.`,
  measured:'Returns measured',inr:'Within estimate',late:'Later than estimate',early:'Earlier than estimate',estAct:(e,a)=>`estimate ${e} days · actual ${a}`,
  pos:{G:'Guard',F:'Forward',C:'Center'},since:n=>`(${n} days ago)`,notpub:'Not published',club:'Team',official:'Official',noclub:'No official statement with a timeline found',nopost:'No post found',topost:d=>`to the post (${d})`,
  details:'Details',lastupd:'Last update',links:'Links',espncard:'ESPN player card',hist:'Injury history',nohist:'No earlier injuries saved for this player yet.',hFrom:'Injured',hEnd:'Returned',hDays:'Days',hurtAt:'Injured',close:'Close',loc:l=>`Injury location: ${l}`,
@@ -38,7 +38,7 @@ try { LANG = localStorage.getItem('nba-lang') === 'en' ? 'en' : 'he'; } catch (e
 const t = (k, ...a) => { const v = STR[LANG][k]; return typeof v === 'function' ? v(...a) : v; };
 
 /* ---------- injury words ---------- */
-const TYPE_HE = {Knee:'ברך',Ankle:'קרסול',Hamstring:'ירך אחורית',Foot:'כף רגל',Shoulder:'כתף',Calf:'שוק',Achilles:'גיד אכילס',Toe:'בוהן',Back:'גב',Illness:'מחלה',Hand:'כף יד',Leg:'רגל',Heel:'עקב',Thumb:'אגודל',Abdomen:'בטן',Groin:'מפשעה',Ribs:'צלעות',"Coach's Decision":'החלטת מאמן',Concussion:'זעזוע מוח',Undisclosed:'לא נמסר',Hip:'אגן',Suspension:'הרחקה',Wrist:'שורש כף היד',Elbow:'מרפק',Neck:'צוואר',Quadriceps:'ירך קדמית',Thigh:'ירך',Eye:'עין',Face:'פנים',Finger:'אצבע',Chest:'חזה',Rest:'מנוחה',Personal:'סיבה אישית'};
+const TYPE_HE = {Head:'ראש',Knee:'ברך',Ankle:'קרסול',Hamstring:'ירך אחורית',Foot:'כף רגל',Shoulder:'כתף',Calf:'שוק',Achilles:'גיד אכילס',Toe:'בוהן',Back:'גב',Illness:'מחלה',Hand:'כף יד',Leg:'רגל',Heel:'עקב',Thumb:'אגודל',Abdomen:'בטן',Groin:'מפשעה',Ribs:'צלעות',"Coach's Decision":'החלטת מאמן',Concussion:'זעזוע מוח',Undisclosed:'לא נמסר',Hip:'אגן',Suspension:'הרחקה',Wrist:'שורש כף היד',Elbow:'מרפק',Neck:'צוואר',Quadriceps:'ירך קדמית',Thigh:'ירך',Eye:'עין',Face:'פנים',Finger:'אצבע',Chest:'חזה',Rest:'מנוחה',Personal:'סיבה אישית'};
 const DET_HE = {Bruise:'חבלה',Strain:'מתיחה',Fracture:'שבר',Soreness:'כאבים',Surgery:'ניתוח',Sprain:'נקע',Inflammation:'דלקת',Tendinitis:'דלקת בגיד',Spasms:'עוויתות',Tear:'קרע','Pinched Nerve':'עצב לחוץ','Stress reaction':'תגובת עומס','Herniated disc':'פריצת דיסק','Plantar fasciitis':'דלקת בפסיה הפלנטרית',Contusion:'חבלה',Dislocation:'פריקה',Tightness:'תפיסה','Not Specified':''};
 const SIDE = {he:{Left:'שמאל',Right:'ימין'},en:{Left:'left',Right:'right'}};
 const STATUS = {'Out':['out','out'],'Day-To-Day':['dtd','dtd'],'Suspension':['susp','oth']};
@@ -73,6 +73,29 @@ const typeTxt = i => LANG === 'he'
   : [i.type, i.det && i.det !== 'Not Specified' ? i.det.toLowerCase() : '', SIDE.en[i.side]].filter(Boolean).join(', ');
 const loc = (i, k) => LANG === 'he' ? i[k] : (i[k + '_en'] || '');
 
+/* ---------- 3-year history (official NBA injury reports) ----------
+   sp row: [playerId, team, type, side, detail, from, returned ('' = still out), gamesMissed, spellNo, said?]
+   said: [date, text, url, source, estLoDays, estHiDays, kind] */
+const HI = D.hist || {players:{}, sp:[]};
+const HS = HI.sp.map(r => ({pid:r[0], team:r[1], type:r[2], side:r[3], det:r[4], from:r[5], end:r[6], out:r[7], said:r[9] || null}));
+const hName = pid => (D.players.find(p => p.id === pid) || {}).n || (HI.players[pid] || [pid.replace(/^n:/,'')])[0];
+const seasonOf = d => { const y = +d.slice(0,4) - (d.slice(5,7) < '08' ? 1 : 0); return `${y}-${String(y+1).slice(2)}`; };
+const SEASONS = [...new Set(HS.map(r => seasonOf(r.from)))].sort().reverse();
+const kindTxt = w => { const K = t('kinds'), u = n => n % 7 === 0 && n >= 14 ? (LANG==='he' ? `${n/7} שבועות` : `${n/7} weeks`) : (LANG==='he' ? `${n} ימים` : `${n} days`);
+  if (w[6] === 'season') return K.season; if (w[6] === 'indef') return K.indef;
+  if (w[6] === 'reeval') return `${K.reeval} ${u(w[4])}`; if (w[6] === 'min') return `${K.min} ${u(w[4])}`;
+  return w[4] === w[5] ? u(w[4]) : (w[4] % 7 === 0 && w[5] % 7 === 0 ? (LANG==='he' ? `${w[4]/7}-${w[5]/7} שבועות` : `${w[4]/7}-${w[5]/7} weeks`) : (LANG==='he' ? `${w[4]}-${w[5]} ימים` : `${w[4]}-${w[5]} days`)); };
+/* verdict of one statement against the real return: inr / late / early / null */
+const verdict = r => {
+  const w = r.said; if (!w || !r.end || w[6] === 'indef' || w[4] == null) return null;
+  const act = days(w[0], r.end);
+  if (w[6] === 'season') return act >= w[4] ? 'inr' : 'early';
+  if (act < w[4] * .9) return 'early';
+  if (w[5] != null && act > w[5] * 1.1) return 'late';
+  return 'inr';
+};
+const saidCell = r => r.said ? `<span class="said"><b>${esc(kindTxt(r.said))}</b> <small class="mut">${fmtS(r.said[0])}${r.said[3] ? ' · ' + esc(r.said[3]) : ''}</small>${r.said[2] ? ` <a href="${esc(r.said[2])}" target="_blank" rel="noopener" aria-label="${esc(t('ofq'))}">↗</a>` : ''}</span>` : '<span class="mut">—</span>';
+
 /* ---------- state ---------- */
 const st = {team:'', status:'all', region:'', q:'', sort:'soon'};
 const fromHash = () => { const h = location.hash.slice(1).toUpperCase(); st.team = TEAMS[h] ? h : ''; };
@@ -101,8 +124,10 @@ function badge(ab, cls=''){
 /* player figure: a bobblehead toy in team colours, initials on the chest, injury spot on the body */
 const initials = n => n.replace(/\b(Jr|Sr|II|III|IV)\.?$/,'').split(/[\s-]+/).filter(Boolean).map(w => w[0]).slice(0,2).join('').toUpperCase();
 const DREG = {head:[110,90],shoulder:[67,170],hand:[56,269],back:[96,202],ribs:[128,211],abdomen:[110,224],hip:[85,251],groin:[110,269],hamstring:[92,287],knee:[85,323],calf:[84,340],leg:[84,340],ankle:[84,361],achilles:[85,356],foot:[74,385]};
+/* figures live in one sprite sheet per team: [file, index, count] */
+const dollImg = id => { const x = (D.sheets || {})[id]; return x ? `<svg x="0" y="0" width="220" height="430" overflow="hidden"><image href="dolls/${x[0]}" x="${-x[1]*220}" y="0" width="${x[2]*220}" height="430" preserveAspectRatio="none"/></svg>` : `<image href="dolls/${id}.webp" x="0" y="0" width="220" height="430"/>`; };
 function doll(p, i, big){
-  if ((window.NBA_DATA.skin||{})[p.id]){
+  if ((D.sheets||{})[p.id]){
     const k = i ? reg(i.type) : 'other'; let spot = '';
     if (i && DREG[k]){
       let [sx,sy] = DREG[k];
@@ -110,7 +135,7 @@ function doll(p, i, big){
       if (sx !== 110 && i.side === 'Right') sx = Math.min(sx, 220-sx);
       spot = `<g class="spot ${i.status==='Out'?'':'dtd'}"><circle class="ring" cx="${sx}" cy="${sy}" r="13"/><circle cx="${sx}" cy="${sy}" r="9"/></g>` + (big ? `<text class="spotl" x="${sx > 110 ? sx - 18 : sx + 18}" y="${sy}" text-anchor="${sx > 110 ? 'end' : 'start'}">${esc(rName(k))}</text>` : '');
     }
-    return `<svg class="doll photo ${big?'big':''}" viewBox="0 0 220 430" role="img" aria-label="${esc(p.n)}${i ? ', ' + esc(t('loc', rName(k))) : ''}"><ellipse cx="110" cy="424" rx="64" ry="6" class="shadow"/><image href="dolls/${p.id}.webp" x="0" y="0" width="220" height="430"/>${spot}</svg>`;
+    return `<svg class="doll photo ${big?'big':''}" viewBox="0 0 220 430" role="img" aria-label="${esc(p.n)}${i ? ', ' + esc(t('loc', rName(k))) : ''}"><ellipse cx="110" cy="424" rx="64" ry="6" class="shadow"/>${dollImg(p.id)}${spot}</svg>`;
   }
   const sk = (window.NBA_DATA.skin||{})[p.id];
   const x = TEAMS[p.team] || {c:'#444', a:'#ccc'}, c = x.c, a = (x.a.toLowerCase() === c.toLowerCase()) ? '#fff' : x.a, ink = onC(c);
@@ -193,7 +218,7 @@ const teamTag = ab => `<span class="tm"><i style="background:${TEAMS[ab]?.c||'#8
 function renderList(){
   const L = filtered();
   $('#list tbody').innerHTML = L.map(p => `<tr data-id="${esc(p.id)}" tabindex="0" role="button" aria-label="${esc(t('open', p.n))}">
-    <td data-l="${t('player')}"><div><div class="pn">${esc(p.n)}</div>${teamTag(p.team)}</div></td>
+    <td data-l="${t('player')}"><div><div class="pn"><bdi>${esc(p.n)}</bdi></div>${teamTag(p.team)}</div></td>
     <td data-l="${t('injury')}">${esc(typeTxt(p.c))}</td>
     <td data-l="${t('status')}">${stChip(p.c.status)}</td>
     <td data-l="${t('ret')}">${retCell(p.c)}</td>
@@ -221,17 +246,30 @@ function renderCal(){
   }).join('') : `<p class="mut">${t('noret')}</p>`;
 }
 
+let dashN = 25;
 function renderDash(){
-  const R = [];
-  D.players.filter(p => !st.team || p.team === st.team).forEach(p => p.inj.forEach(i => { if (i.end && i.ret0){ const s = i.from || i.upd; R.push({p, i, est:days(s,i.ret0), act:days(s,i.end)}); } }));
-  if (!R.length){ $('#dash').innerHTML = `<div class="box"><p class="mut" style="margin:0">${esc(t('dashEmpty', fmt(D.updated)))}</p></div>`; return; }
-  const cls = r => r.act > r.est*1.1 ? ['late','var(--out)'] : r.act < r.est*.9 ? ['early','var(--early)'] : ['inr','var(--ok)'];
-  const n = k => R.filter(r => cls(r)[0] === k).length;
-  $('#dash').innerHTML = `<div class="box"><div class="tiles"><div class="tile"><b>${R.length}</b><span>${t('measured')}</span></div><div class="tile"><b>${n('inr')}</b><span>${t('inr')}</span></div><div class="tile"><b>${n('late')}</b><span>${t('late')}</span></div><div class="tile"><b>${n('early')}</b><span>${t('early')}</span></div></div>` +
-    R.sort((a,b)=>b.i.end.localeCompare(a.i.end)).map(r => { const c = cls(r), mx = Math.max(r.est, r.act, 1);
-      return `<div class="drow"><span><b>${esc(r.p.n)}</b> <small class="mut">${esc(typeTxt(r.i))}</small></span>
-      <span class="ctrack"><i style="width:${r.est/mx*100}%;background:#90caf9"></i><i style="width:${r.act/mx*100}%;background:${c[1]};height:4px;top:6px"></i></span>
-      <span style="color:${c[1]};font-weight:700">${t(c[0])}<br><small class="mut">${t('estAct', r.est, r.act)}</small></span></div>`; }).join('') + '</div>';
+  const R = HS.filter(r => (!st.team || r.team === st.team) && verdict(r)).map(r => ({r, v:verdict(r)}));
+  if (!R.length){ $('#dash').innerHTML = `<div class="box"><p class="mut" style="margin:0">${esc(st.team ? t('dashNone') : t('dashEmpty', fmt(D.updated)))}</p></div>`; return; }
+  const col = {late:'var(--out)', early:'var(--early)', inr:'var(--ok)'};
+  const n = k => R.filter(x => x.v === k).length;
+  R.sort((a,b) => b.r.end.localeCompare(a.r.end));
+  const rows = R.slice(0, dashN).map(({r, v}) => { const w = r.said, act = days(w[0], r.end), est = w[5] ?? w[4], mx = Math.max(est, act, 1);
+    return `<div class="drow" data-pid="${esc(r.pid)}" role="button" tabindex="0"><span><b><bdi>${esc(hName(r.pid))}</bdi></b> <small class="mut">${esc(r.team)} · ${esc(typeTxt(r))}</small><br><small class="mut">"${esc(w[1].length > 120 ? w[1].slice(0,117) + '…' : w[1])}"</small></span>
+      <span class="ctrack"><i style="width:${Math.min(100,est/mx*100)}%;background:#90caf9"></i><i style="width:${act/mx*100}%;background:${col[v]};height:4px;top:6px"></i></span>
+      <span style="color:${col[v]};font-weight:700">${t(v)}<br><small class="mut">${esc(t('said'))}: ${esc(kindTxt(w))} · ${seasonOf(w[0]) !== seasonOf(r.end) ? (LANG==='he' ? 'בפועל: לא חזר באותה עונה' : 'actual: did not return that season') : (LANG==='he' ? `בפועל ${act} ימים` : `actual ${act} days`)}</small>${w[2] ? ` <a href="${esc(w[2])}" target="_blank" rel="noopener" aria-label="${esc(t('ofq'))}">↗</a>` : ''}</span></div>`; }).join('');
+  $('#dash').innerHTML = `<div class="box"><div class="tiles"><div class="tile"><b>${R.length}</b><span>${t('measured')}</span></div><div class="tile"><b>${n('inr')}</b><span>${t('inr')}</span></div><div class="tile"><b>${n('late')}</b><span>${t('late')}</span></div><div class="tile"><b>${n('early')}</b><span>${t('early')}</span></div></div>${rows}` +
+    (R.length > dashN ? `<button type="button" class="chip more" id="dashmore">${t('more', Math.min(50, R.length - dashN))}</button>` : '') + '</div>';
+}
+
+/* team page / home: 3-year injury list */
+let h3Season = '', h3N = 40;
+function renderHist(){
+  const L = HS.filter(r => (!st.team || r.team === st.team) && (!h3Season || seasonOf(r.from) === h3Season));
+  $('#h3h').textContent = st.team ? t('h3', tName(st.team), L.length) : t('h3all', L.length);
+  $('#h3seas').innerHTML = ['', ...SEASONS].map(x => `<button type="button" class="chip" data-season="${x}" aria-pressed="${h3Season === x}">${x || t('allseas')}</button>`).join('');
+  $('#h3').innerHTML = L.length ? `<div class="scroll"><table class="stack"><thead><tr><th>${t('player')}</th>${st.team ? '' : `<th>${t('teamc')}</th>`}<th>${t('injury')}</th><th>${t('hFrom')}</th><th>${t('hEnd')}</th><th>${t('gms')}</th><th>${t('said')}</th></tr></thead><tbody>` +
+    L.slice(0, h3N).map(r => `<tr data-pid="${esc(r.pid)}" tabindex="0" role="button"><td data-l="${t('player')}"><b><bdi>${esc(hName(r.pid))}</bdi></b></td>${st.team ? '' : `<td data-l="${t('teamc')}">${esc(r.team)}</td>`}<td data-l="${t('injury')}">${esc(typeTxt(r))}</td><td data-l="${t('hFrom')}">${fmt(r.from)}</td><td data-l="${t('hEnd')}">${r.end ? fmt(r.end) : `<span class="st out">${t('stillout')}</span>`}</td><td data-l="${t('gms')}">${r.out}</td><td data-l="${t('said')}">${saidCell(r)}</td></tr>`).join('') +
+    `</tbody></table></div>` + (L.length > h3N ? `<button type="button" class="chip more" id="h3more">${t('more', Math.min(100, L.length - h3N))}</button>` : '') : `<p class="mut">${t('h3none')}</p>`;
 }
 
 /* ---------- player dialog ---------- */
@@ -239,15 +277,15 @@ const dlg = $('#dlg');
 let openId = '';
 function show(id){
   const p = D.players.find(x => x.id === id); if (!p) return;
-  openId = id;
+  openId = id; openPid = '';
   const i = cur(p) || p.inj[0], tm = TEAMS[p.team] || {c:'#333'};
   $('#dhead').style.background = tm.c;
-  $('#dname').textContent = p.n;
+  $('#dname').innerHTML = `<bdi>${esc(p.n)}</bdi>`;
   $('#dsub').textContent = `${tName(p.team)} · ${t('pos')[p.pos] || p.pos}`;
   const row = (k,v) => v ? `<dt>${k}</dt><dd>${v}</dd>` : '';
   const he = s => `<span lang="he" dir="rtl">${esc(s)}</span>`;
   const txt = k => esc(loc(i, k));
-  const past = p.inj.filter(x => x.end);
+  const past = HS.filter(r => r.pid === p.id);
   $('#dbody').innerHTML = `<div class="dgrid"><div class="mini">${doll(p, i, true)}</div><dl class="facts">
     ${row(t('injury'), esc(typeTxt(i)))}
     ${row(t('status'), stChip(i.status))}
@@ -259,12 +297,30 @@ function show(id){
     ${row(t('lastupd'), fmt(i.upd))}
     ${row(t('links'), `<a href="https://www.espn.com/nba/player/_/id/${esc(p.id)}">${t('espncard')}</a>`)}
   </dl></div>
-  <div class="hist"><h3>${t('hist')}</h3>${past.length ? `<div class="scroll"><table><thead><tr><th>${t('injury')}</th><th>${t('hFrom')}</th><th>${t('hEnd')}</th><th>${t('hDays')}</th></tr></thead><tbody>${past.map(x=>`<tr><td>${esc(typeTxt(x))}</td><td>${fmt(x.from||x.upd)}</td><td>${fmt(x.end)}</td><td>${days(x.from||x.upd,x.end)}</td></tr>`).join('')}</tbody></table></div>` : `<p class="mut">${t('nohist')}</p>`}</div>`;
+  ${histTable(past)}`;
   if (!dlg.open) dlg.showModal();
 }
+function histTable(past){
+  return `<div class="hist"><h3>${t('hist')}</h3>${past.length ? `<div class="scroll"><table><thead><tr><th>${t('injury')}</th><th>${t('teamc')}</th><th>${t('hFrom')}</th><th>${t('hEnd')}</th><th>${t('gms')}</th><th>${t('said')}</th></tr></thead><tbody>${past.map(r=>`<tr><td>${esc(typeTxt(r))}</td><td>${esc(r.team)}</td><td>${fmt(r.from)}</td><td>${r.end ? fmt(r.end) : `<span class="st out">${t('stillout')}</span>`}</td><td>${r.out}</td><td>${saidCell(r)}</td></tr>`).join('')}</tbody></table></div>` : `<p class="mut">${t('nohist')}</p>`}</div>`;
+}
+/* a player who is not on today's report: figure + 3-year history */
+function showHist(pid){
+  if (D.players.some(p => p.id === pid && cur(p))) return show(pid);
+  const past = HS.filter(r => r.pid === pid); if (!past.length) return;
+  const last = past[0], team = (HI.players[pid] || [])[1] || last.team, p = {id:pid, n:hName(pid), team};
+  openId = ''; openPid = pid;
+  $('#dhead').style.background = (TEAMS[team] || {c:'#333'}).c;
+  $('#dname').innerHTML = `<bdi>${esc(p.n)}</bdi>`;
+  $('#dsub').textContent = tName(team);
+  const espn = /^\d+$/.test(pid) ? `<dt>${t('links')}</dt><dd><a href="https://www.espn.com/nba/player/_/id/${esc(pid)}">${t('espncard')}</a></dd>` : '';
+  $('#dbody').innerHTML = `<div class="dgrid"><div class="mini">${doll(p, {...last, status:last.end ? '' : 'Out'}, true)}</div><dl class="facts">
+    <dt>${t('injury')}</dt><dd>${esc(typeTxt(last))}</dd><dt>${t('hFrom')}</dt><dd>${fmt(last.from)}</dd><dt>${t('hEnd')}</dt><dd>${last.end ? fmt(last.end) : t('stillout')}</dd>${espn}</dl></div>${histTable(past)}`;
+  if (!dlg.open) dlg.showModal();
+}
+let openPid = '';
 $('#dx').onclick = () => dlg.close();
 dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
-dlg.addEventListener('close', () => { openId = ''; });
+dlg.addEventListener('close', () => { openId = ''; openPid = ''; });
 
 /* ---------- language ---------- */
 function applyLang(){
@@ -280,7 +336,7 @@ function applyLang(){
   $('#sort').innerHTML = [['soon','soon'],['far','far'],['team','byt'],['upd','upd']].map(([v,k]) => `<option value="${v}">${t(k)}</option>`).join('');
   $('#status').innerHTML = [['all','all'],['Out','out'],['Day-To-Day','dtd']].map(([v,k]) => `<button type="button" class="chip" data-s="${v}" aria-pressed="${st.status===v}">${t(k)}</button>`).join('');
   render();
-  if (openId) show(openId);
+  if (openId) show(openId); else if (openPid) showHist(openPid);
 }
 document.querySelector('.langs').onclick = e => { const b = e.target.closest('[data-lang]'); if (!b || b.dataset.lang === LANG) return; LANG = b.dataset.lang; try { localStorage.setItem('nba-lang', LANG); } catch (er) {} applyLang(); };
 
@@ -307,8 +363,8 @@ function renderHead(){
   $('#home').hidden = !!x; $('#dollsec').hidden = !x;
   document.title = x ? t('teamTitle', x.n) : t('title');
 }
-function render(){ $('#sort').value = st.sort; renderHead(); renderBadges(); drawBody(); renderList(); renderCal(); renderCards(); renderDash(); }
-const setTeam = ab => { st.team = ab; st.region = ''; history.replaceState(null, '', ab ? '#' + ab.toLowerCase() : location.pathname + location.search); render(); window.scrollTo(0, 0); };
+function render(){ $('#sort').value = st.sort; renderHead(); renderBadges(); drawBody(); renderList(); renderCal(); renderCards(); renderHist(); renderDash(); }
+const setTeam = ab => { st.team = ab; st.region = ''; h3Season = ''; h3N = 40; dashN = 25; history.replaceState(null, '', ab ? '#' + ab.toLowerCase() : location.pathname + location.search); render(); window.scrollTo(0, 0); };
 $('#sort').onchange = e => { st.sort = e.target.value; renderList(); };
 $('#q').oninput = e => { st.q = e.target.value; renderList(); };
 $('#status').onclick = e => { const b = e.target.closest('[data-s]'); if (!b) return; st.status = b.dataset.s; document.querySelectorAll('#status .chip').forEach(x => x.setAttribute('aria-pressed', x === b)); renderList(); };
@@ -321,9 +377,12 @@ $('#active').onclick = e => { const b = e.target.closest('[data-clear]'); if (!b
   if (k === 'region' || k === 'all') st.region = '';
   if (k === 'status' || k === 'all') { st.status = 'all'; document.querySelectorAll('#status .chip').forEach(x => x.setAttribute('aria-pressed', x.dataset.s === 'all')); }
   render(); };
-document.addEventListener('click', e => { const r = e.target.closest('[data-id]'); if (r && !e.target.closest('a')) show(r.dataset.id); });
+document.addEventListener('click', e => { if (e.target.closest('a')) return; const r = e.target.closest('[data-id]'); if (r) return show(r.dataset.id); const h = e.target.closest('[data-pid]'); if (h) showHist(h.dataset.pid); });
+$('#h3seas').onclick = e => { const b = e.target.closest('[data-season]'); if (!b) return; h3Season = b.dataset.season; h3N = 40; renderHist(); };
+$('#h3').addEventListener('click', e => { if (e.target.closest('#h3more')) { h3N += 100; renderHist(); } });
+$('#dash').addEventListener('click', e => { if (e.target.closest('#dashmore')) { dashN += 50; renderDash(); } });
 document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches?.('[role=button]:not(button)')) { e.preventDefault(); e.target.dispatchEvent(new MouseEvent('click', {bubbles:true})); } });
-window.addEventListener('hashchange', () => { fromHash(); st.region = ''; render(); window.scrollTo(0, 0); });
+window.addEventListener('hashchange', () => { fromHash(); st.region = ''; h3Season = ''; h3N = 40; dashN = 25; render(); window.scrollTo(0, 0); });
 $('#back').onclick = $('#fab').onclick = e => { e.preventDefault(); setTeam(''); scrollTo(0,0); };
 fromHash(); applyLang();
 }

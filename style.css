@@ -199,3 +199,13 @@ body:has(dialog[open]) .fab{display:none}
 .regclear{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:8px 0;padding:10px 12px;border-radius:12px;background:var(--early);color:#fff;font-weight:700}
 .regclear button{font:inherit;font-weight:800;min-height:44px;padding:6px 16px;border:0;border-radius:22px;background:#fff;color:#14171c;cursor:pointer}
 .regclear button:hover{background:#ffe9a8}
+
+.hist3 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px}
+.hist3 table tbody tr,.drow[data-pid]{cursor:pointer}
+.hist3 table tbody tr:hover,.drow[data-pid]:hover{background:var(--soft)}
+.said b{font-weight:700}
+.said a,.drow a{text-decoration:none;font-weight:700}
+.chip.more{margin-top:12px}
+.drow small{line-height:1.4}
+
+svg.doll.big{overflow:visible}
