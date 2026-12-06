@@ -7,7 +7,7 @@ raw = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding='utf-8')); year = 
 d = json.loads((here/'data'/'injuries.json').read_text(encoding='utf-8'))
 NAME = {p['id']: re.sub(r' (Jr\.|Sr\.|III|II|IV)$', '', p['n']) for p in d['players']}
 U = str.maketrans({'？': '?', '＆': '&', '＝': '=', '；': ';'})
-INJ = re.compile(r"injur|\bout\b|questionable|doubtful|probable|available|return|sprain|strain|surg|mri|week|miss|ruled|sore|knee|ankle|foot|hamstring|calf|groin|back|hip|wrist|hand|finger|shoulder|thumb|concussion|illness|re-evaluat|tear|torn|fracture|contusion|achilles|acl|mcl|toe|oblique|rib|locker room|won't|listed|cleared|rehab|recover|timetable|sidelined|practice|ramp|debut|injury report|reconditioning|tendin", re.I)
+INJ = re.compile(r"injur|\bout\b|questionable|doubtful|probable|available|return|sprain|strain|surg|mri|week|miss|ruled|sore|knee|ankle|foot|hamstring|calf|groin|\bback\b|\bhip\b|wrist|\bhand\b|finger|shoulder|thumb|concussion|illness|re-evaluat|\btear\b|torn|fracture|contusion|achilles|\bacl\b|\bmcl\b|\btoe\b|oblique|\bribs?\b|locker room|won't|listed|cleared|rehab|recover|timetable|sidelined|practice|ramp|debut|injury report|reconditioning|tendin", re.I)
 SKIP = re.compile(r"trade talks|traded|edition of|podcast|spin move|HOOPIN|in win vs", re.I)
 def names_him(pid, t):
     full = NAME[pid]; first, sur = full.split(' ', 1) if ' ' in full else ('', full)
