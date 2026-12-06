@@ -101,18 +101,44 @@ const st = {team:'', status:'all', region:'', q:'', sort:'soon'};
 const fromHash = () => { const h = location.hash.slice(1).toUpperCase(); st.team = TEAMS[h] ? h : ''; };
 
 /* ---------- body figure ---------- */
-const figure = () => `
-<g class="lim">
- <circle cx="110" cy="32" r="22"/><rect x="102" y="50" width="16" height="16" rx="4"/>
- <path d="M66 72 Q40 120 44 150 L36 226" fill="none" stroke="var(--fig)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M154 72 Q180 120 176 150 L184 226" fill="none" stroke="var(--fig)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M90 258 L92 330 L92 402" fill="none" stroke="var(--fig)" stroke-width="21" stroke-linecap="round"/>
- <path d="M130 258 L128 330 L128 402" fill="none" stroke="var(--fig)" stroke-width="21" stroke-linecap="round"/>
- <ellipse cx="88" cy="414" rx="17" ry="8"/><ellipse cx="132" cy="414" rx="17" ry="8"/>
-</g>
-<path class="jer" d="M72 62 L148 62 Q160 70 162 84 L152 192 L68 192 L58 84 Q60 70 72 62Z"/>
-<path class="jer" d="M66 186 L154 186 L158 266 L116 266 L110 236 L104 266 L62 266Z"/>
-<path d="M92 62 Q110 84 128 62" fill="none" stroke="var(--bg)" stroke-width="3"/>`;
+/* the body map figure: a drawn athlete in the team's colours (home page: neutral blue and red) */
+const figure = () => {
+  const tm = TEAMS[st.team], jc = tm ? tm.c : '#1d428a', tc = tm ? (tm.a.toLowerCase() === jc.toLowerCase() ? '#ffffff' : tm.a) : '#c8102e';
+  const ink = onC(jc), word = tm ? tm.ab : '';
+  const limb = (d, w) => `<path d="${d}" fill="none" stroke="url(#fsk)" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+  return `<defs>
+  <linearGradient id="fsk" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="var(--skin2)"/><stop offset=".5" stop-color="var(--skin1)"/><stop offset="1" stop-color="var(--skin2)"/></linearGradient>
+  <linearGradient id="fjr" x1="0" x2="1"><stop offset="0" stop-color="${jc}"/><stop offset="1" stop-color="${jc}"/></linearGradient>
+  <linearGradient id="fsd" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".22"/><stop offset=".45" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+  <radialGradient id="fsh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+ </defs>
+ <ellipse cx="110" cy="420" rx="62" ry="9" fill="url(#fsh)"/>
+ <g class="fig">
+  ${limb('M74 76 Q52 96 48 132 Q46 150 44 160 Q40 196 38 222', 17)}
+  ${limb('M146 76 Q168 96 172 132 Q174 150 176 160 Q180 196 182 222', 17)}
+  <ellipse cx="37" cy="232" rx="9" ry="12" fill="var(--skin2)"/><ellipse cx="183" cy="232" rx="9" ry="12" fill="var(--skin2)"/>
+  <rect x="31" y="200" width="13" height="9" rx="3" fill="${tc}"/><rect x="176" y="200" width="13" height="9" rx="3" fill="${tc}"/>
+  ${limb('M92 262 Q88 290 91 304 Q85 330 89 352 Q91 372 91 392', 21)}${limb('M128 262 Q132 290 129 304 Q135 330 131 352 Q129 372 129 392', 21)}
+  <rect x="81" y="372" width="20" height="22" rx="5" fill="#f4f4f4"/><rect x="119" y="372" width="20" height="22" rx="5" fill="#f4f4f4"/>
+  <rect x="81" y="378" width="20" height="3" fill="${tc}"/><rect x="119" y="378" width="20" height="3" fill="${tc}"/>
+  <path d="M78 392 Q78 386 86 386 L98 386 Q103 388 104 396 L106 404 Q108 412 98 413 L74 413 Q66 412 68 405 Q70 398 78 392Z" fill="#222"/>
+  <path d="M142 392 Q142 386 134 386 L122 386 Q117 388 116 396 L114 404 Q112 412 122 413 L146 413 Q154 412 152 405 Q150 398 142 392Z" fill="#222"/>
+  <path d="M66 411 L106 411 L106 416 Q86 418 66 416Z M114 411 L154 411 L154 416 Q134 418 114 416Z" fill="#fff"/>
+  <path d="M100 50 L120 50 L122 68 L98 68Z" fill="var(--skin2)"/>
+  <ellipse cx="88" cy="34" rx="4" ry="7" fill="var(--skin2)"/><ellipse cx="132" cy="34" rx="4" ry="7" fill="var(--skin2)"/>
+  <ellipse cx="110" cy="31" rx="21" ry="24" fill="url(#fsk)"/>
+  <path d="M89 26 Q90 6 110 6 Q130 6 131 26 Q124 14 110 14 Q96 14 89 26Z" fill="#2a1d16"/>
+  <path d="M89 22 Q110 12 131 22 L131 28 Q110 18 89 28Z" fill="${tc}"/>
+ </g>
+ <path fill="url(#fjr)" d="M84 62 Q110 84 136 62 L146 66 Q148 84 158 96 L156 196 Q110 204 64 196 L62 96 Q72 84 74 66Z"/><path fill="url(#fsd)" d="M84 62 Q110 84 136 62 L146 66 Q148 84 158 96 L156 196 Q110 204 64 196 L62 96 Q72 84 74 66Z"/>
+ <path d="M84 62 Q110 84 136 62" fill="none" stroke="${tc}" stroke-width="4"/>
+ <path d="M74 66 Q72 84 62 96 M146 66 Q148 84 158 96" fill="none" stroke="${tc}" stroke-width="3"/>
+ ${word ? `<text x="110" y="128" text-anchor="middle" font-family="Rubik,sans-serif" font-weight="900" font-size="20" fill="${ink}" letter-spacing="1">${esc(word)}</text>` : `<circle cx="110" cy="128" r="15" fill="none" stroke="${ink}" stroke-width="2.4"/><path d="M95 128 H125 M110 113 V143 M99 117 Q110 128 99 139 M121 117 Q110 128 121 139" fill="none" stroke="${ink}" stroke-width="1.8"/>`}
+ <path fill="url(#fjr)" d="M64 190 L156 190 L162 270 Q138 274 118 270 L110 244 L102 270 Q82 274 58 270Z"/><path fill="url(#fsd)" d="M64 190 L156 190 L162 270 Q138 274 118 270 L110 244 L102 270 Q82 274 58 270Z"/>
+ <path d="M64 190 L156 190 L156 199 L64 199Z" fill="${tc}"/>
+ <path d="M61 205 L58 270 M159 205 L162 270" stroke="${tc}" stroke-width="5"/>
+ <path d="M70 110 Q80 118 78 150 M150 110 Q140 118 142 150" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="3"/>`;
+};
 
 /* team roundel: team colours and abbreviation (no official logo files) */
 const lum = h => { const n = parseInt(h.slice(1),16), c = [n>>16,(n>>8)&255,n&255].map(v => { v/=255; return v<=.03928 ? v/12.92 : ((v+.055)/1.055)**2.4; }); return .2126*c[0]+.7152*c[1]+.0722*c[2]; };
