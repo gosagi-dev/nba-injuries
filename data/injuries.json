@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "teams": [
   [
    "ATL",
@@ -964,12 +964,12 @@
      "side": "",
      "ret": "2027-02-26",
      "end": "",
-     "club": "",
+     "club": "עבר ניתוח לתיקון שבר ג'ונס בעצם המסרק החמישית בכף רגל שמאל (אינדיאנה, 8.12).",
      "note": "שבר ג'ונס בכף רגל שמאל. צפי 10–12 שבועות.",
      "rb": "",
      "src": "ESPN",
      "ret0": "2027-02-26",
-     "club_en": "",
+     "club_en": "Had surgery to repair a Jones fracture of the fifth metatarsal in his left foot (Pacers, Dec 8).",
      "note_en": "Jones fracture in the left foot. Expected 10–12 weeks.",
      "rb_en": ""
     }
@@ -1715,9 +1715,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-07",
+     "upd": "2026-12-08",
      "type": "Foot",
      "loc": "Leg",
      "det": "",
@@ -3277,9 +3277,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-07",
+     "upd": "2026-12-08",
      "type": "Achilles",
      "loc": "Leg",
      "det": "Soreness",
@@ -3305,9 +3305,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-07",
+     "upd": "2026-12-08",
      "type": "Knee",
      "loc": "Leg",
      "det": "",
@@ -3361,9 +3361,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-07",
+     "upd": "2026-12-08",
      "type": "Hamstring",
      "loc": "Leg",
      "det": "",
