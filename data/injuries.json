@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "teams": [
   [
    "ATL",
@@ -475,12 +475,12 @@
     {
      "status": "Out",
      "from": "2026-11-11",
-     "upd": "2026-11-12",
+     "upd": "2026-12-10",
      "type": "Hand",
      "loc": "Arm",
      "det": "",
      "side": "Right",
-     "ret": "2026-12-13",
+     "ret": "2026-12-21",
      "end": "",
      "club": "",
      "note": "שבר בכף יד ימין, ניתוח. צפי 4–6 שבועות.",
@@ -2323,7 +2323,7 @@
      "det": "Sprain",
      "side": "Left",
      "ret": "2026-12-11",
-     "end": "",
+     "end": "2026-12-09",
      "club": "",
      "note": "",
      "rb": "",
@@ -3195,7 +3195,7 @@
     {
      "status": "Out",
      "from": "",
-     "upd": "2026-12-09",
+     "upd": "2026-12-10",
      "type": "Knee",
      "loc": "Leg",
      "det": "",
@@ -3279,7 +3279,7 @@
     {
      "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-09",
+     "upd": "2026-12-10",
      "type": "Achilles",
      "loc": "Leg",
      "det": "Soreness",
@@ -3587,23 +3587,25 @@
    "he": "",
    "inj": [
     {
-     "status": "Day-To-Day",
+     "status": "Out",
      "from": "",
-     "upd": "2026-12-09",
+     "upd": "2026-12-10",
      "type": "Hamstring",
      "loc": "Leg",
-     "det": "",
+     "det": "Strain",
      "side": "Right",
-     "ret": "2026-12-11",
+     "ret": "2027-01-01",
      "end": "",
      "club": "",
      "note": "",
-     "rb": "",
+     "rb": "נוטה שיחזור ביום רביעי 6.1 מול אינדיאנה, כארבעה שבועות אחרי מתיחת הירך האחורית בממפיס.",
      "src": "ESPN",
      "ret0": "2026-12-11",
      "club_en": "",
      "note_en": "",
-     "rb_en": ""
+     "rb_en": "Leans he is back Wed Jan 6 vs Indiana, about four weeks after the hamstring strain in Memphis.",
+     "rbd": "2026-12-10",
+     "rbu": "https://x.com/Ribu18/status/2131072588726333801"
     }
    ]
   },
@@ -3816,6 +3818,34 @@
      "upd": "2026-12-09",
      "type": "Back",
      "loc": "Torso",
+     "det": "",
+     "side": "",
+     "ret": "2026-12-10",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-10",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "3442",
+   "n": "DeAndre Jordan",
+   "team": "NO",
+   "pos": "C",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-10",
+     "type": "Illness",
+     "loc": "Other",
      "det": "",
      "side": "",
      "ret": "2026-12-10",
