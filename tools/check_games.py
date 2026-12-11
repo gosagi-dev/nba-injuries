@@ -11,6 +11,7 @@ played = {}
 for l in pathlib.Path(sys.argv[1]).read_text().split():
     dt, pid = l.split('|'); dt = f'{dt[:4]}-{dt[4:6]}-{dt[6:8]}'
     played.setdefault(pid, []).append(dt)
+W0 = min(d2 for v in played.values() for d2 in v) if played else '9999'  # first day the PLAYED file covers
 onrep = {l.split('|')[3] for l in pathlib.Path(sys.argv[2]).read_text(encoding='utf-8').splitlines() if l.count('|') >= 3}
 f = here/'data'/'injuries.json'
 d = json.loads(f.read_text(encoding='utf-8'))
@@ -20,6 +21,7 @@ for p in d['players']:
     for i in p['inj']:
         if i['end'] and i['end'] < (i['upd'] or '0'): continue
         if i['end'] and p['id'] in onrep: continue
+        if i['end'] and i['end'] < W0: continue  # closed before this file's window: its return game is not in it
         cand = [g for g in G if g >= i['upd'] and (g > i['upd'] or p['id'] not in onrep)]
         if cand and (not i['end'] or cand[0] != i['end']) and (not i['end'] or p['id'] not in onrep):
             out.append(f"{p['n']} ({p['team']}): played {cand[0]}, injury {i['type']} updated {i['upd']}, was end={i['end'] or 'open'}")
