@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "teams": [
   [
    "ATL",
@@ -3053,9 +3053,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-10",
+     "upd": "2026-12-11",
      "type": "Hamstring",
      "loc": "Leg",
      "det": "",
@@ -3757,9 +3757,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-10",
+     "upd": "2026-12-11",
      "type": "Knee",
      "loc": "Leg",
      "det": "Soreness",
@@ -3897,7 +3897,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-11",
      "type": "Back",
@@ -3925,7 +3925,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-11",
      "type": "Neck",
@@ -3981,7 +3981,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-11",
      "type": "Back",

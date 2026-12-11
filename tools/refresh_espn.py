@@ -29,6 +29,8 @@ for pid, r in feed.items():
     i = next((i for i in p['inj'] if not i.get('end')), None)
     if i and r['type'] and i['type'] != r['type'] and i['ret'] and r['upd'] > i['upd'] and i['ret'] < r['upd']:
         i['end'] = end; i = None  # a new injury after the old one's expected return: close the old one
+    if not i and p['inj'] and p['inj'][0].get('end') and p['inj'][0]['upd'] == r['upd'] and p['inj'][0]['type'] == r['type']:
+        continue  # same ESPN entry as an injury already closed (he played since): don't reopen it
     if not i:
         i = {'status': '', 'from': '', 'upd': '', 'type': '', 'loc': '', 'det': '', 'side': '', 'ret': '', 'end': '', 'club': '',
              'note': '', 'rb': '', 'src': 'ESPN', 'ret0': r['ret'], 'club_en': '', 'note_en': '', 'rb_en': ''}
