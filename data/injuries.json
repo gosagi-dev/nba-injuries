@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "teams": [
   [
    "ATL",
@@ -4147,7 +4147,7 @@
      "loc": "Arm",
      "det": "Sprain",
      "side": "Left",
-     "ret": "2026-12-12",
+     "ret": "2026-12-13",
      "end": "",
      "club": "",
      "note": "",
@@ -4168,7 +4168,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-12",
      "type": "Hamstring",
