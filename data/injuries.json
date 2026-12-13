@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "teams": [
   [
    "ATL",
@@ -809,7 +809,7 @@
      "loc": "Leg",
      "det": "Sprain",
      "side": "Left",
-     "ret": "2026-12-13",
+     "ret": "2026-12-14",
      "end": "",
      "club": "קיבל אישור לחזור לפעילות כדורסל על המגרש. מעקב יומיומי (דטרויט, 11.12).",
      "note": "נקע בקרסול שמאל באימון שיקום של הירך האחורית. לפחות עוד שבוע.",
@@ -3252,6 +3252,25 @@
     {
      "status": "Out",
      "from": "",
+     "upd": "2026-12-13",
+     "type": "Knee",
+     "loc": "Leg",
+     "det": "",
+     "side": "",
+     "ret": "2026-12-16",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-16",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    },
+    {
+     "status": "Out",
+     "from": "",
      "upd": "2026-12-10",
      "type": "Knee",
      "loc": "Leg",
@@ -4319,7 +4338,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-13",
      "type": "Ankle",
@@ -4347,14 +4366,14 @@
    "he": "",
    "inj": [
     {
-     "status": "Day-To-Day",
+     "status": "Out",
      "from": "",
-     "upd": "2026-12-12",
+     "upd": "2026-12-13",
      "type": "Rest",
      "loc": "Other",
      "det": "",
      "side": "",
-     "ret": "2026-12-13",
+     "ret": "2026-12-14",
      "end": "",
      "club": "",
      "note": "",
@@ -4375,14 +4394,14 @@
    "he": "",
    "inj": [
     {
-     "status": "Day-To-Day",
+     "status": "Out",
      "from": "",
-     "upd": "2026-12-12",
+     "upd": "2026-12-13",
      "type": "Rest",
      "loc": "Other",
      "det": "",
      "side": "",
-     "ret": "2026-12-13",
+     "ret": "2026-12-14",
      "end": "",
      "club": "",
      "note": "",
@@ -4403,14 +4422,14 @@
    "he": "",
    "inj": [
     {
-     "status": "Day-To-Day",
+     "status": "Out",
      "from": "",
-     "upd": "2026-12-12",
+     "upd": "2026-12-13",
      "type": "Illness",
      "loc": "Other",
      "det": "",
      "side": "",
-     "ret": "2026-12-13",
+     "ret": "2026-12-14",
      "end": "",
      "club": "",
      "note": "",
@@ -4461,7 +4480,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-13",
      "type": "Ankle",
@@ -4531,6 +4550,62 @@
      "rb": "",
      "src": "ESPN",
      "ret0": "2026-12-13",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "4066354",
+   "n": "Payton Pritchard",
+   "team": "BOS",
+   "pos": "G",
+   "he": "",
+   "inj": [
+    {
+     "status": "Out",
+     "from": "",
+     "upd": "2026-12-13",
+     "type": "Personal",
+     "loc": "Other",
+     "det": "",
+     "side": "",
+     "ret": "2026-12-14",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-14",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "5105806",
+   "n": "Jett Howard",
+   "team": "DAL",
+   "pos": "G",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-13",
+     "type": "Knee",
+     "loc": "Leg",
+     "det": "",
+     "side": "Right",
+     "ret": "2026-12-14",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-14",
      "club_en": "",
      "note_en": "",
      "rb_en": ""
