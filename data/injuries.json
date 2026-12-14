@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "teams": [
   [
    "ATL",
@@ -453,7 +453,7 @@
      "det": "",
      "side": "Right",
      "ret": "2026-12-14",
-     "end": "",
+     "end": "2026-12-13",
      "club": "",
      "note": "",
      "rb": "",
@@ -1030,9 +1030,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-13",
+     "upd": "2026-12-14",
      "type": "Calf",
      "loc": "Leg",
      "det": "Soreness",
@@ -1113,7 +1113,7 @@
      "det": "Soreness",
      "side": "Right",
      "ret": "2026-12-13",
-     "end": "",
+     "end": "2026-12-13",
      "club": "",
      "note": "",
      "rb": "",
@@ -1490,6 +1490,25 @@
     {
      "status": "Out",
      "from": "",
+     "upd": "2026-12-14",
+     "type": "Not Injury Related",
+     "loc": "",
+     "det": "",
+     "side": "",
+     "ret": "2026-12-16",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-16",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    },
+    {
+     "status": "Out",
+     "from": "",
      "upd": "2026-12-05",
      "type": "Coach's Decision",
      "loc": "Other",
@@ -1604,7 +1623,7 @@
     {
      "status": "Out",
      "from": "2026-11-25",
-     "upd": "2026-12-13",
+     "upd": "2026-12-14",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
@@ -1835,7 +1854,7 @@
      "loc": "Leg",
      "det": "Plantar Fasciitis",
      "side": "Right",
-     "ret": "2026-12-14",
+     "ret": "2026-12-16",
      "end": "",
      "club": "",
      "note": "",
@@ -1883,6 +1902,25 @@
    "pos": "C",
    "he": "",
    "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-14",
+     "type": "Illness",
+     "loc": "Other",
+     "det": "",
+     "side": "",
+     "ret": "2026-12-14",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-14",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    },
     {
      "status": "Out",
      "from": "",
@@ -2149,7 +2187,7 @@
      "loc": "Leg",
      "det": "Strain",
      "side": "Right",
-     "ret": "2026-12-14",
+     "ret": "2026-12-16",
      "end": "",
      "club": "",
      "note": "",
@@ -2177,7 +2215,7 @@
      "loc": "Leg",
      "det": "Not Specified",
      "side": "Left",
-     "ret": "2026-12-14",
+     "ret": "2026-12-16",
      "end": "",
      "club": "",
      "note": "",
@@ -2205,7 +2243,7 @@
      "loc": "Leg",
      "det": "Sprain",
      "side": "Right",
-     "ret": "2026-12-14",
+     "ret": "2026-12-16",
      "end": "",
      "club": "",
      "note": "נקע גבוה בקרסול. המאמן: מתקדם יפה, בלי צפי.",
@@ -2833,7 +2871,7 @@
      "loc": "Leg",
      "det": "Not Specified",
      "side": "Right",
-     "ret": "2026-12-23",
+     "ret": "2026-12-14",
      "end": "",
      "club": "",
      "note": "קרע ברצועה הפנימית (MCL). צפי 6–8 שבועות.",
@@ -2863,7 +2901,7 @@
      "loc": "Torso",
      "det": "Pinched Nerve",
      "side": "Left",
-     "ret": "2026-12-14",
+     "ret": "2026-12-16",
      "end": "",
      "club": "",
      "note": "",
@@ -2998,9 +3036,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-12",
+     "upd": "2026-12-14",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
@@ -3026,9 +3064,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-12",
+     "upd": "2026-12-14",
      "type": "Groin",
      "loc": "Groin",
      "det": "Strain",
@@ -3652,9 +3690,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-13",
+     "upd": "2026-12-14",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Soreness",
@@ -4002,9 +4040,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-12",
+     "upd": "2026-12-14",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
@@ -4252,7 +4290,7 @@
      "loc": "Groin",
      "det": "",
      "side": "",
-     "ret": "2026-12-14",
+     "ret": "2026-12-16",
      "end": "",
      "club": "",
      "note": "",
@@ -4301,9 +4339,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-12",
+     "upd": "2026-12-14",
      "type": "Hamstring",
      "loc": "Leg",
      "det": "",
@@ -4387,9 +4425,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-13",
+     "upd": "2026-12-14",
      "type": "Rest",
      "loc": "Other",
      "det": "",
@@ -4415,9 +4453,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-13",
+     "upd": "2026-12-14",
      "type": "Rest",
      "loc": "Other",
      "det": "",
@@ -4443,9 +4481,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-13",
+     "upd": "2026-12-14",
      "type": "Illness",
      "loc": "Other",
      "det": "",
@@ -4508,7 +4546,7 @@
      "loc": "Leg",
      "det": "Sprain",
      "side": "Left",
-     "ret": "2026-12-28",
+     "ret": "2026-12-23",
      "end": "",
      "club": "בדיקת MRI אישרה נקע בקרסול שמאל. נפצע ברבע השלישי בפילדלפיה (אורלנדו, 13.12).",
      "note": "",
@@ -4529,9 +4567,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-13",
+     "upd": "2026-12-14",
      "type": "Ankle",
      "loc": "Leg",
      "det": "",
@@ -4557,9 +4595,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-13",
+     "upd": "2026-12-14",
      "type": "Lower Leg",
      "loc": "Leg",
      "det": "Bruise",
@@ -4585,9 +4623,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-13",
+     "upd": "2026-12-14",
      "type": "Personal",
      "loc": "Other",
      "det": "",
@@ -4697,9 +4735,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-13",
+     "upd": "2026-12-14",
      "type": "Back",
      "loc": "Torso",
      "det": "Spasms",
@@ -4795,6 +4833,34 @@
      "rb": "",
      "src": "ESPN",
      "ret0": "2026-12-14",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "5231919",
+   "n": "Karim Lopez",
+   "team": "MEM",
+   "pos": "F",
+   "he": "",
+   "inj": [
+    {
+     "status": "Out",
+     "from": "",
+     "upd": "2026-12-14",
+     "type": "Hamstring",
+     "loc": "Leg",
+     "det": "Strain",
+     "side": "Right",
+     "ret": "2026-12-16",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-16",
      "club_en": "",
      "note_en": "",
      "rb_en": ""
