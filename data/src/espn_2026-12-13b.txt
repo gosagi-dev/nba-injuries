@@ -1,0 +1,96 @@
+ATL|Asa Newell|F|4873201|Out|2026-11-17|Toe|Leg||Left|2027-03-17
+ATL|CJ McCollum|G|2490149|Out|2026-11-17|Calf|Leg|Strain|Left|2026-12-19
+ATL|Henri Veesaar|C|5105571|Out|2026-09-21|Knee|Leg||Right|2027-07-01
+ATL|Jalen Johnson|F|4701230|Out|2026-12-14|Ankle|Leg|Sprain|Left|2026-12-17
+ATL|Luguentz Dort|G|4397020|Out|2026-12-14|Shoulder|Arm|Sprain|Left|2026-12-14
+ATL|Mouhamed Gueye|F|4712863|Out|2026-12-11|Foot|Leg|Fracture|Left|2027-01-07
+BKN|Grant Nelson|F|4702670|Out|2026-12-12|Ankle|Leg|Sprain|Right|2026-12-14
+BKN|Moritz Wagner|C|3150844|Out|2026-12-09|Knee|Leg|Soreness|Left|2026-12-18
+BKN|Nolan Traore|G|5279130|Out|2026-11-23|Hamstring|Leg|Strain|Right|2027-01-27
+BOS|Neemias Queta|C|4397424|Out|2026-12-13|Rest|Other|||2026-12-14
+BOS|Paul George|F|4251|Out|2026-12-13|Rest|Other|||2026-12-14
+BOS|Payton Pritchard|G|4066354|Out|2026-12-13|Personal|Other|||2026-12-14
+CHA|Kon Knueppel|G|5061575|Out|2026-12-10|Hamstring|Leg|Strain|Left|2026-12-18
+CHI|Caleb Wilson|F|5095151|Out|2026-12-10|Hand|Arm||Right|2026-12-21
+CHI|Leonard Miller|F|5044385|Out|2026-12-13|Illness|Other|||2026-12-14
+CHI|Norman Powell|G|2595516|Out|2026-12-12|Hamstring|Leg||Right|2026-12-14
+CLE|Nae'Qwan Tomlin|F|5106268|Out|2026-11-30|Back|Torso|||2026-12-15
+CLE|Norchad Omier|C|4702134|Out|2026-12-01|Foot|Leg|Surgery||2027-01-13
+DAL|Dereck Lively II|C|4683688|Out|2026-12-07|Foot|Leg|Surgery|Right|2026-12-22
+DAL|Jett Howard|G|5105806|Day-To-Day|2026-12-13|Knee|Leg||Right|2026-12-14
+DAL|Kyrie Irving|G|6442|Day-To-Day|2026-12-13|Thumb|Arm|Not Specified|Left|2026-12-14
+DAL|Moussa Cisse|C|4701208|Day-To-Day|2026-12-13|Shoulder|Arm|Sprain|Right|2026-12-14
+DAL|Sergio de Larrea|F|5279129|Out|2026-12-13|Knee|Leg|Strain|Right|2026-12-16
+DAL|Tarik Biberovic|F|5148538|Out|2026-12-01|Heel|Leg|Inflammation|Right|2026-12-19
+DEN|Spencer Jones|F|4592427|Out|2026-12-02|Thumb|Arm|Sprain|Left|2026-12-17
+DET|Cade Cunningham|G|4432166|Out|2026-12-10|Knee|Leg||Right|2026-12-27
+DET|Jalen Duren|C|4433621|Out|2026-12-12|Ankle|Leg|Sprain|Left|2026-12-14
+DET|Javonte Green|G|2596112|Out|2026-12-12|Groin|Groin|Strain|Left|2026-12-14
+DET|Paul Reed|F|4278562|Out|2026-12-12|Ankle|Leg|Sprain|Right|2026-12-14
+DET|Taurean Prince|F|2990962|Out|2026-11-24|Knee|Leg|Surgery|Right|2026-12-27
+GS|Draymond Green|F|6589|Day-To-Day|2026-12-13|Shoulder|Arm|Not Specified|Right|2026-12-14
+GS|Gary Payton II|G|3134903|Day-To-Day|2026-12-13|Knee|Leg|Inflammation|Left|2026-12-14
+GS|Jimmy Butler III|F|6430|Out|2026-12-11|Knee|Leg|Surgery|Right|2027-01-15
+GS|Kristaps Porzingis|C|3102531|Out|2026-11-06|Illness|Other|||2027-01-02
+GS|Moses Moody|G|4432171|Out|2026-12-11|Knee|Leg|Surgery|Left|2027-01-15
+IND|Ben Sheppard|G|4433076|Out|2026-10-28|Knee|Leg||Left|2027-01-02
+IND|Quenton Jackson|G|4592829|Out|2026-12-04|Foot|Leg|Fracture||2027-03-02
+IND|Tyrese Haliburton|G|4396993|Out|2026-12-13|Calf|Leg|Soreness|Right|2026-12-16
+LAC|Bradley Beal|G|6580|Out|2026-10-15|Knee|Leg|Inflammation|Right|2026-12-31
+LAC|Jordan Miller|G|4396818|Out|2026-08-26|Shoulder|Arm|Surgery|Left|2027-03-02
+LAC|Yanic Konan Niederhauser|C|5108024|Out|2026-12-11|Toe|Leg|Soreness|Right|2026-12-13
+LAL|Luka Doncic|G|3945274|Out|2026-12-14|Calf|Leg|Bruise|Right|2026-12-16
+MEM|Cameron Boozer|F|5041935|Out|2026-11-23|Ankle|Leg|Sprain|Right|2026-12-21
+MEM|GG Jackson|F|5105550|Out|2026-11-17|Foot|Leg|Surgery|Left|2027-01-18
+MEM|Richie Saunders|G|5105462|Out|2026-11-07|Knee|Leg|Surgery|Right|2027-01-18
+MEM|Ty Jerome|G|4065733|Out|2026-12-10|Hamstring|Leg|Strain|Right|2027-01-03
+MIA|Pelle Larsson|G|4601025|Day-To-Day|2026-12-13|Ankle|Leg|||2026-12-14
+MIL|Gary Trent Jr.|G|4277843|Day-To-Day|2026-12-13|Groin|Groin|Soreness|Left|2026-12-14
+MIL|Kyle Kuzma|F|3134907|Day-To-Day|2026-12-13|Groin|Groin|Soreness|Right|2026-12-14
+MIL|Myles Turner|C|3133628|Out|2026-11-30|Knee|Leg|Sprain|Right|2027-01-12
+MIN|Anthony Edwards|G|4594268|Out|2026-10-29|Knee|Leg|Surgery|Right|2026-12-21
+MIN|Donte DiVincenzo|G|3934673|Out|2026-12-07|Achilles|Leg|Surgery|Right|2027-01-03
+MIN|Jaylen Clark|G|4432247|Out|2026-12-13|Hamstring|Leg|Strain|Right|2026-12-14
+MIN|Joan Beringer|F|5279133|Day-To-Day|2026-12-13|Knee|Leg|Soreness|Left|2026-12-14
+MIN|LaMelo Ball|G|4432816|Out|2026-12-13|Ankle|Leg|Sprain|Left|2026-12-14
+MIN|Terrence Shannon Jr.|G|4432847|Day-To-Day|2026-12-13|Wrist|Arm|Bruise|Left|2026-12-14
+NO|Bennedict Mathurin|G|4683634|Out|2026-12-14|Foot|Leg||Left|2026-12-14
+NO|Karlo Matkovic|F|4997538|Out|2026-12-14|Achilles|Leg|Soreness|Left|2026-12-14
+NY|Jalen Brunson|G|3934672|Day-To-Day|2026-12-14|Wrist|Arm|Soreness|Left|2026-12-14
+NY|Jordan Clarkson|G|2528426|Out|2026-12-11|Foot|Leg|Plantar Fasciitis|Right|2026-12-14
+NY|Miles McBride|G|4431823|Out|2026-12-11|Groin|Groin|||2026-12-14
+OKC|Cason Wallace|G|4683692|Out|2026-10-31|Shoulder|Arm|Surgery|Left|2027-03-02
+OKC|Chet Holmgren|C|4433255|Out|2026-10-31|Knee|Leg||Right|2027-01-02
+OKC|Isaiah Hartenstein|C|4222252|Out|2026-12-13|Back|Torso|Spasms||2026-12-16
+OKC|Jalen Williams|G|4593803|Out|2026-11-23|Leg|Leg|Fracture|Left|2027-03-02
+OKC|Thomas Sorber|C|5061603|Out|2026-11-18|Knee|Leg|||2027-01-31
+ORL|Franz Wagner|F|4566434|Out|2026-12-13|Ankle|Leg|Sprain|Left|2026-12-28
+ORL|Izaiyah Nelson|F|5107251|Out|2026-12-11|Ankle|Leg|Surgery|Left|2027-01-01
+ORL|Jonathan Isaac|F|4065654|Out|2026-12-05|Knee|Leg|Not Specified|Left|2026-12-14
+ORL|Noah Penda|F|5214637|Out|2026-12-05|Hamstring|Leg|Strain|Right|2026-12-14
+ORL|Paolo Banchero|F|4432573|Out|2026-12-04|Ankle|Leg|Sprain|Right|2026-12-14
+PHI|Ariel Hukporti|C|4871141|Out|2026-10-06|Achilles|Leg|Surgery|Right|2027-10-01
+PHI|Dean Wade|F|3912848|Out|2026-12-13|Hamstring|Leg||Left|2026-12-17
+PHI|Dominick Barlow|F|4870562|Day-To-Day|2026-12-13|Knee|Leg|Sprain|Right|2026-12-14
+PHI|Jaylen Brown|G|3917376|Out|2026-12-13|Hamstring|Leg||Left|2026-12-17
+PHX|Khaman Maluach|C|5203685|Day-To-Day|2026-12-14|Ankle|Leg|Sprain|Left|2026-12-14
+PHX|Luke Kennard|G|3913174|Out|2026-12-14|Back|Torso|||2026-12-16
+PHX|Mark Williams|C|4701232|Out|2026-09-11|Shoulder|Arm|Surgery|Left|2027-02-03
+POR|Damian Lillard|G|6606|Out|2026-12-13|Calf|Leg|Soreness|Right|2026-12-15
+POR|Jrue Holiday|G|3995|Out|2026-12-12|Shoulder|Arm|Strain|Left|2026-12-15
+POR|Shaedon Sharpe|G|4914336|Out|2026-08-24|Knee|Leg|Surgery|Right|2027-03-02
+POR|Vit Krejci|G|4578893|Out|2026-11-11|Ankle|Leg||Left|2027-01-12
+SAC|Ben Simmons|G|3907387|Out|2026-10-21|Achilles|Leg|Surgery|Right|2027-10-01
+SAC|Keegan Murray|F|4594327|Out|2026-12-13|Ankle|Leg||Left|2026-12-16
+SA|De'Aaron Fox|G|4066259|Out|2026-12-12|Hamstring|Leg||Right|2026-12-15
+SA|Dylan Harper|G|5037871|Out|2026-12-13|Ankle|Leg|Soreness|Right|2026-12-15
+SA|Jayden Quaintance|F|5101845|Out|2026-12-03|Knee|Leg|Surgery|Right|2026-12-15
+SA|Keldon Johnson|F|4395723|Out|2026-12-10|Hamstring|Leg|Strain|Right|2027-01-01
+TOR|Collin Murray-Boyles|F|5093267|Out|2026-12-13|Lower Leg|Leg|Bruise|Left|2026-12-14
+TOR|Trayce Jackson-Davis|F|4431684|Out|2026-12-07|Ankle|Leg|Sprain|Left|2026-12-22
+UTAH|Jaren Jackson Jr.|F|4277961|Out|2026-12-14|Knee|Leg|Not Specified|Right|2026-12-23
+UTAH|Josh Green|G|4432811|Out|2026-12-05|Ankle|Leg|Sprain|Right|2026-12-16
+WSH|Jamir Watkins|G|4606840|Out|2026-07-30|Knee|Leg|Surgery|Left|2027-04-02
+WSH|Justin Champagnie|F|4432907|Out|2026-10-28|Foot|Leg|Not Specified|Right|2027-02-25
+WSH|Kyshawn George|F|5174563|Day-To-Day|2026-12-13|Wrist|Arm|Bruise|Left|2026-12-14
+WSH|Tristan Vukcevic|F|4997537|Out|2026-12-02|Hip|Torso|Pinched Nerve|Left|2026-12-14
