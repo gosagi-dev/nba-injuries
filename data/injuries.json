@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "teams": [
   [
    "ATL",
@@ -2412,6 +2412,25 @@
     {
      "status": "Out",
      "from": "",
+     "upd": "2026-12-15",
+     "type": "Ankle",
+     "loc": "Leg",
+     "det": "Sprain",
+     "side": "Left",
+     "ret": "2026-12-17",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-17",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    },
+    {
+     "status": "Out",
+     "from": "",
      "upd": "2026-12-05",
      "type": "Ankle",
      "loc": "Leg",
@@ -2695,8 +2714,8 @@
      "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-15",
-     "type": "Hamstring",
-     "loc": "Leg",
+     "type": "Rest",
+     "loc": "Other",
      "det": "",
      "side": "",
      "ret": "2026-12-16",
@@ -2738,6 +2757,25 @@
    "pos": "F",
    "he": "",
    "inj": [
+    {
+     "status": "Out",
+     "from": "",
+     "upd": "2026-12-15",
+     "type": "Knee",
+     "loc": "Leg",
+     "det": "Inflammation",
+     "side": "Left",
+     "ret": "2026-12-22",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-22",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    },
     {
      "status": "Out",
      "from": "",
@@ -4715,7 +4753,7 @@
      "loc": "Leg",
      "det": "",
      "side": "Right",
-     "ret": "2026-12-14",
+     "ret": "2026-12-16",
      "end": "",
      "club": "",
      "note": "",
@@ -5047,8 +5085,8 @@
      "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-15",
-     "type": "Knee",
-     "loc": "Leg",
+     "type": "Rest",
+     "loc": "Other",
      "det": "",
      "side": "Right",
      "ret": "2026-12-16",
@@ -5167,12 +5205,14 @@
      "end": "",
      "club": "",
      "note": "",
-     "rb": "",
+     "rb": "נקע בקרסול ימין (לפי ג'ורדן אוט). דווין בוקר צופה כמה משחקים בחוץ. נוטה לחזרה עד 23.12, בביטחון בינוני.",
      "src": "ESPN",
      "ret0": "2026-12-16",
      "club_en": "",
      "note_en": "",
-     "rb_en": ""
+     "rb_en": "Right ankle sprain (per Jordan Ott). Devin Booker expects a few missed games. Leans he is back by Dec 23, moderate confidence.",
+     "rbd": "2026-12-15",
+     "rbu": "https://x.com/Ribu18/status/2132832262634807712"
     }
    ]
   },
@@ -5254,6 +5294,34 @@
      "rb": "",
      "src": "ESPN",
      "ret0": "2026-12-16",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "4596528",
+   "n": "Lawson Lovering",
+   "team": "MEM",
+   "pos": "C",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-15",
+     "type": "Toe",
+     "loc": "Leg",
+     "det": "Sprain",
+     "side": "Right",
+     "ret": "2026-12-15",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-15",
      "club_en": "",
      "note_en": "",
      "rb_en": ""
