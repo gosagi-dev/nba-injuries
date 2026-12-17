@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "teams": [
   [
    "ATL",
@@ -422,7 +422,7 @@
      "loc": "Leg",
      "det": "Strain",
      "side": "Left",
-     "ret": "2026-12-18",
+     "ret": "2026-12-21",
      "end": "",
      "club": "הקבוצה: בדיקה חוזרת בעוד 4 שבועות",
      "note": "מתיחה בירך האחורית השמאלית.",
@@ -860,9 +860,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-16",
+     "upd": "2026-12-17",
      "type": "Elbow",
      "loc": "Arm",
      "det": "Inflammation",
@@ -1241,10 +1241,29 @@
   {
    "id": "4066648",
    "n": "Rui Hachimura",
-   "team": "LAC",
+   "team": "DEN",
    "pos": "F",
    "he": "",
    "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-17",
+     "type": "Not Injury Related",
+     "loc": "",
+     "det": "",
+     "side": "",
+     "ret": "2026-12-17",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-17",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    },
     {
      "status": "Day-To-Day",
      "from": "",
@@ -1553,7 +1572,7 @@
      "det": "",
      "side": "",
      "ret": "2026-12-18",
-     "end": "",
+     "end": "2026-12-16",
      "club": "",
      "note": "",
      "rb": "",
@@ -2750,9 +2769,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-16",
+     "upd": "2026-12-17",
      "type": "Calf",
      "loc": "Leg",
      "det": "",
@@ -3959,9 +3978,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-16",
+     "upd": "2026-12-17",
      "type": "Personal",
      "loc": "Other",
      "det": "",
@@ -4296,9 +4315,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-16",
+     "upd": "2026-12-17",
      "type": "Knee",
      "loc": "Leg",
      "det": "Soreness",
@@ -4738,9 +4757,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-16",
+     "upd": "2026-12-17",
      "type": "Knee",
      "loc": "Leg",
      "det": "",
@@ -4812,6 +4831,25 @@
    "pos": "G",
    "he": "",
    "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-17",
+     "type": "Knee",
+     "loc": "Leg",
+     "det": "Soreness",
+     "side": "Left",
+     "ret": "2026-12-17",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-17",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    },
     {
      "status": "Day-To-Day",
      "from": "",
@@ -4974,9 +5012,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-16",
+     "upd": "2026-12-17",
      "type": "Knee",
      "loc": "Leg",
      "det": "",
@@ -5058,7 +5096,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-17",
      "type": "Back",
@@ -5338,9 +5376,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-15",
+     "upd": "2026-12-17",
      "type": "Illness",
      "loc": "Other",
      "det": "",
@@ -5366,9 +5404,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-15",
+     "upd": "2026-12-17",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Inflammation",
@@ -5394,9 +5432,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-15",
+     "upd": "2026-12-17",
      "type": "Calf",
      "loc": "Leg",
      "det": "Strain",
@@ -5422,9 +5460,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-15",
+     "upd": "2026-12-17",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
@@ -5452,9 +5490,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-15",
+     "upd": "2026-12-17",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Soreness",
@@ -5592,9 +5630,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-16",
+     "upd": "2026-12-17",
      "type": "Rest",
      "loc": "Other",
      "det": "",
@@ -5648,9 +5686,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-16",
+     "upd": "2026-12-17",
      "type": "Back",
      "loc": "Torso",
      "det": "Spasms",
@@ -5704,9 +5742,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-16",
+     "upd": "2026-12-17",
      "type": "Illness",
      "loc": "Other",
      "det": "",
@@ -5788,9 +5826,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-16",
+     "upd": "2026-12-17",
      "type": "Back",
      "loc": "Torso",
      "det": "Soreness",
@@ -5816,9 +5854,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-16",
+     "upd": "2026-12-17",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
@@ -5844,7 +5882,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-17",
      "type": "Illness",
@@ -5872,7 +5910,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-17",
      "type": "Ankle",
@@ -5900,7 +5938,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-17",
      "type": "Lower Leg",
@@ -5935,13 +5973,237 @@
      "loc": "Leg",
      "det": "",
      "side": "Left",
-     "ret": "2026-12-16",
+     "ret": "2026-12-18",
      "end": "",
      "club": "",
      "note": "",
      "rb": "",
      "src": "ESPN",
      "ret0": "2026-12-16",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "5242496",
+   "n": "Noa Essengue",
+   "team": "CHI",
+   "pos": "F",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-17",
+     "type": "Back",
+     "loc": "Torso",
+     "det": "",
+     "side": "",
+     "ret": "2026-12-18",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-18",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "3936099",
+   "n": "Derrick Jones Jr.",
+   "team": "DEN",
+   "pos": "F",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-17",
+     "type": "Not Injury Related",
+     "loc": "",
+     "det": "",
+     "side": "",
+     "ret": "2026-12-17",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-17",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "2991139",
+   "n": "Kris Dunn",
+   "team": "DEN",
+   "pos": "G",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-17",
+     "type": "Not Injury Related",
+     "loc": "",
+     "det": "",
+     "side": "",
+     "ret": "2026-12-17",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-17",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "2991235",
+   "n": "Steven Adams",
+   "team": "HOU",
+   "pos": "C",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-17",
+     "type": "Back",
+     "loc": "Torso",
+     "det": "",
+     "side": "",
+     "ret": "2026-12-18",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-18",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "3064290",
+   "n": "Aaron Gordon",
+   "team": "LAC",
+   "pos": "F",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-17",
+     "type": "Not Injury Related",
+     "loc": "",
+     "det": "",
+     "side": "",
+     "ret": "2026-12-18",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-18",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "4431690",
+   "n": "Zeke Nnaji",
+   "team": "LAC",
+   "pos": "F",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-17",
+     "type": "Not Injury Related",
+     "loc": "",
+     "det": "",
+     "side": "",
+     "ret": "2026-12-18",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-18",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "4411057",
+   "n": "Kevin McCullar Jr.",
+   "team": "TOR",
+   "pos": "G",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-17",
+     "type": "Hamstring",
+     "loc": "Leg",
+     "det": "",
+     "side": "",
+     "ret": "2026-12-20",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-20",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "4433134",
+   "n": "Scottie Barnes",
+   "team": "TOR",
+   "pos": "F",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-17",
+     "type": "Knee",
+     "loc": "Leg",
+     "det": "",
+     "side": "Right",
+     "ret": "2026-12-18",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-18",
      "club_en": "",
      "note_en": "",
      "rb_en": ""
