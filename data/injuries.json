@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "teams": [
   [
    "ATL",
@@ -1425,7 +1425,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-20",
      "type": "Knee",
@@ -1502,12 +1502,12 @@
     {
      "status": "Out",
      "from": "",
-     "upd": "2026-12-19",
+     "upd": "2026-12-20",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
      "side": "Right",
-     "ret": "2026-12-20",
+     "ret": "2026-12-21",
      "end": "",
      "club": "",
      "note": "נקע בינוני בקרסול. בדיקה חוזרת בעוד 4 שבועות.",
@@ -4063,9 +4063,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-19",
+     "upd": "2026-12-20",
      "type": "Calf",
      "loc": "Leg",
      "det": "Bruise",
@@ -4358,7 +4358,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-20",
      "type": "Face",
@@ -5119,9 +5119,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-18",
+     "upd": "2026-12-20",
      "type": "Knee",
      "loc": "Leg",
      "det": "Not Specified",
@@ -5887,7 +5887,7 @@
      "loc": "Leg",
      "det": "Sprain",
      "side": "Right",
-     "ret": "2026-12-19",
+     "ret": "2026-12-21",
      "end": "",
      "club": "",
      "note": "",
@@ -6300,9 +6300,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-19",
+     "upd": "2026-12-20",
      "type": "Pelvis",
      "loc": "Groin",
      "det": "Bruise",
@@ -6720,9 +6720,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-19",
+     "upd": "2026-12-20",
      "type": "Thumb",
      "loc": "Arm",
      "det": "Sprain",
@@ -7000,9 +7000,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-19",
+     "upd": "2026-12-20",
      "type": "Calf",
      "loc": "Leg",
      "det": "Soreness",
@@ -7112,7 +7112,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-20",
      "type": "Shoulder",
