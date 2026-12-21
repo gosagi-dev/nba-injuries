@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "teams": [
   [
    "ATL",
@@ -690,12 +690,12 @@
     {
      "status": "Out",
      "from": "",
-     "upd": "2026-12-07",
+     "upd": "2026-12-21",
      "type": "Foot",
      "loc": "Leg",
      "det": "Surgery",
      "side": "Right",
-     "ret": "2026-12-22",
+     "ret": "2026-12-26",
      "end": "",
      "club": "עבר לחלקים ללא מגע באימוני הקבוצה. בדיקה חוזרת בעוד כשבועיים (דאלאס, 7.12).",
      "note": "",
@@ -802,9 +802,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-20",
+     "upd": "2026-12-21",
      "type": "Hamstring",
      "loc": "Leg",
      "det": "",
@@ -2217,9 +2217,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-20",
+     "upd": "2026-12-21",
      "type": "Back",
      "loc": "Torso",
      "det": "Spasms",
@@ -2468,12 +2468,12 @@
     {
      "status": "Out",
      "from": "",
-     "upd": "2026-12-15",
+     "upd": "2026-12-21",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
      "side": "Right",
-     "ret": "2026-12-23",
+     "ret": "2026-12-29",
      "end": "",
      "club": "",
      "note": "נקע גבוה בקרסול. המאמן: מתקדם יפה, בלי צפי.",
@@ -4630,9 +4630,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-20",
+     "upd": "2026-12-21",
      "type": "Abdomen",
      "loc": "Torso",
      "det": "",
@@ -5016,9 +5016,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-20",
+     "upd": "2026-12-21",
      "type": "Knee",
      "loc": "Leg",
      "det": "Bruise",
@@ -5189,12 +5189,12 @@
     {
      "status": "Out",
      "from": "",
-     "upd": "2026-12-13",
+     "upd": "2026-12-21",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
      "side": "Left",
-     "ret": "2026-12-23",
+     "ret": "2026-12-29",
      "end": "",
      "club": "בדיקת MRI אישרה נקע בקרסול שמאל. נפצע ברבע השלישי בפילדלפיה (אורלנדו, 13.12).",
      "note": "",
@@ -5215,9 +5215,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-19",
+     "upd": "2026-12-21",
      "type": "Ankle",
      "loc": "Leg",
      "det": "",
@@ -6141,7 +6141,7 @@
      "det": "Soreness",
      "side": "Right",
      "ret": "2026-12-21",
-     "end": "",
+     "end": "2026-12-20",
      "club": "",
      "note": "",
      "rb": "",
@@ -6348,9 +6348,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-19",
+     "upd": "2026-12-21",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
@@ -6460,9 +6460,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-19",
+     "upd": "2026-12-21",
      "type": "Back",
      "loc": "Torso",
      "det": "",
@@ -6656,7 +6656,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-21",
      "type": "Back",
@@ -6890,9 +6890,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-20",
+     "upd": "2026-12-21",
      "type": "Back",
      "loc": "Torso",
      "det": "Spasms",
@@ -6946,9 +6946,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-20",
+     "upd": "2026-12-21",
      "type": "Knee",
      "loc": "Leg",
      "det": "",
@@ -7030,9 +7030,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-20",
+     "upd": "2026-12-21",
      "type": "Knee",
      "loc": "Leg",
      "det": "Soreness",
@@ -7058,9 +7058,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-20",
+     "upd": "2026-12-21",
      "type": "Oblique",
      "loc": "Torso",
      "det": "Strain",
@@ -7170,7 +7170,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-21",
      "type": "Shoulder",
@@ -7198,9 +7198,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-20",
+     "upd": "2026-12-21",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
@@ -7282,9 +7282,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-20",
+     "upd": "2026-12-21",
      "type": "Knee",
      "loc": "Leg",
      "det": "Bruise",
