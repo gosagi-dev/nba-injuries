@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "teams": [
   [
    "ATL",
@@ -881,6 +881,25 @@
     {
      "status": "Day-To-Day",
      "from": "",
+     "upd": "2026-12-22",
+     "type": "Elbow",
+     "loc": "Arm",
+     "det": "",
+     "side": "Right",
+     "ret": "2026-12-22",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-22",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    },
+    {
+     "status": "Day-To-Day",
+     "from": "",
      "upd": "2026-12-19",
      "type": "Elbow",
      "loc": "Arm",
@@ -1059,7 +1078,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-22",
      "type": "Hamstring",
@@ -1266,9 +1285,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-21",
+     "upd": "2026-12-22",
      "type": "Rest",
      "loc": "Other",
      "det": "",
@@ -2751,7 +2770,7 @@
      "loc": "Leg",
      "det": "",
      "side": "Left",
-     "ret": "2026-12-21",
+     "ret": "2026-12-23",
      "end": "",
      "club": "",
      "note": "",
@@ -4453,9 +4472,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-21",
+     "upd": "2026-12-22",
      "type": "Face",
      "loc": "Head",
      "det": "Bruise",
@@ -4828,9 +4847,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-21",
+     "upd": "2026-12-22",
      "type": "Rest",
      "loc": "Other",
      "det": "",
@@ -5507,9 +5526,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-21",
+     "upd": "2026-12-22",
      "type": "Wrist",
      "loc": "Arm",
      "det": "Soreness",
@@ -5713,9 +5732,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-21",
+     "upd": "2026-12-22",
      "type": "Rest",
      "loc": "Other",
      "det": "",
@@ -6077,7 +6096,7 @@
      "loc": "Leg",
      "det": "Sprain",
      "side": "Right",
-     "ret": "2026-12-21",
+     "ret": "2026-12-27",
      "end": "",
      "club": "",
      "note": "",
@@ -6098,9 +6117,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-21",
+     "upd": "2026-12-22",
      "type": "Hip",
      "loc": "Torso",
      "det": "",
@@ -6453,9 +6472,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-21",
+     "upd": "2026-12-22",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
@@ -6967,9 +6986,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-21",
+     "upd": "2026-12-22",
      "type": "Thumb",
      "loc": "Arm",
      "det": "Sprain",
@@ -6995,9 +7014,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-21",
+     "upd": "2026-12-22",
      "type": "Illness",
      "loc": "Other",
      "det": "",
@@ -7126,9 +7145,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-20",
+     "upd": "2026-12-22",
      "type": "Calf",
      "loc": "Leg",
      "det": "",
@@ -7182,9 +7201,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-21",
+     "upd": "2026-12-22",
      "type": "Knee",
      "loc": "Leg",
      "det": "Strain",
@@ -7266,9 +7285,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-20",
+     "upd": "2026-12-22",
      "type": "Calf",
      "loc": "Leg",
      "det": "Strain",
@@ -7322,9 +7341,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-21",
+     "upd": "2026-12-22",
      "type": "Illness",
      "loc": "Other",
      "det": "",
@@ -7548,9 +7567,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-21",
+     "upd": "2026-12-22",
      "type": "Personal",
      "loc": "Other",
      "det": "",
@@ -7576,9 +7595,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-21",
+     "upd": "2026-12-22",
      "type": "Rest",
      "loc": "Other",
      "det": "",
@@ -7604,9 +7623,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-21",
+     "upd": "2026-12-22",
      "type": "Back",
      "loc": "Torso",
      "det": "Soreness",
@@ -7688,7 +7707,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-22",
      "type": "Neck",
@@ -7716,7 +7735,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-22",
      "type": "Nose",
@@ -7744,9 +7763,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-21",
+     "upd": "2026-12-22",
      "type": "Hip",
      "loc": "Torso",
      "det": "",
@@ -7786,6 +7805,34 @@
      "rb": "",
      "src": "ESPN",
      "ret0": "2026-12-22",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "5105337",
+   "n": "Maliq Brown",
+   "team": "SA",
+   "pos": "F",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-22",
+     "type": "Lower Leg",
+     "loc": "Leg",
+     "det": "",
+     "side": "Left",
+     "ret": "2026-12-27",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-27",
      "club_en": "",
      "note_en": "",
      "rb_en": ""
