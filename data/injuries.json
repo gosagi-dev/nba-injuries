@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "teams": [
   [
    "ATL",
@@ -494,12 +494,12 @@
     {
      "status": "Out",
      "from": "2026-11-11",
-     "upd": "2026-12-22",
+     "upd": "2026-12-23",
      "type": "Hand",
      "loc": "Arm",
      "det": "",
      "side": "Right",
-     "ret": "2026-12-23",
+     "ret": "2026-12-26",
      "end": "",
      "club": "",
      "note": "שבר בכף יד ימין, ניתוח. צפי 4–6 שבועות.",
@@ -879,9 +879,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-22",
+     "upd": "2026-12-23",
      "type": "Elbow",
      "loc": "Arm",
      "det": "",
@@ -2274,9 +2274,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-22",
+     "upd": "2026-12-23",
      "type": "Back",
      "loc": "Torso",
      "det": "Spasms",
@@ -5398,7 +5398,7 @@
     {
      "status": "Out",
      "from": "",
-     "upd": "2026-12-21",
+     "upd": "2026-12-23",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
@@ -6201,7 +6201,7 @@
      "det": "",
      "side": "Right",
      "ret": "2026-12-23",
-     "end": "",
+     "end": "2026-12-22",
      "club": "",
      "note": "",
      "rb": "",
@@ -6644,11 +6644,11 @@
     {
      "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-22",
+     "upd": "2026-12-23",
      "type": "Hip",
      "loc": "Torso",
-     "det": "",
-     "side": "",
+     "det": "Bruise",
+     "side": "Left",
      "ret": "2026-12-23",
      "end": "",
      "club": "",
@@ -7343,9 +7343,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-22",
+     "upd": "2026-12-23",
      "type": "Oblique",
      "loc": "Torso",
      "det": "Strain",
@@ -7793,9 +7793,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-22",
+     "upd": "2026-12-23",
      "type": "Back",
      "loc": "Torso",
      "det": "",
@@ -8192,6 +8192,62 @@
      "loc": "Leg",
      "det": "Soreness",
      "side": "Left",
+     "ret": "2026-12-23",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-23",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "4702745",
+   "n": "Amari Williams",
+   "team": "BOS",
+   "pos": "F",
+   "he": "",
+   "inj": [
+    {
+     "status": "Out",
+     "from": "",
+     "upd": "2026-12-23",
+     "type": "Teeth",
+     "loc": "Head",
+     "det": "Surgery",
+     "side": "",
+     "ret": "2026-12-25",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-25",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "4431687",
+   "n": "Patrick Williams",
+   "team": "CHI",
+   "pos": "F",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-23",
+     "type": "Hamstring",
+     "loc": "Leg",
+     "det": "Soreness",
+     "side": "Right",
      "ret": "2026-12-23",
      "end": "",
      "club": "",
