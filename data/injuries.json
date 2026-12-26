@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "teams": [
   [
    "ATL",
@@ -1436,9 +1436,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-25",
+     "upd": "2026-12-26",
      "type": "Illness",
      "loc": "Other",
      "det": "",
@@ -4386,12 +4386,12 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-25",
+     "upd": "2026-12-26",
      "type": "Quadriceps",
      "loc": "Leg",
-     "det": "",
+     "det": "Bruise",
      "side": "Right",
      "ret": "2026-12-27",
      "end": "",
@@ -5001,7 +5001,7 @@
      "det": "",
      "side": "",
      "ret": "",
-     "end": "",
+     "end": "2026-12-25",
      "club": "",
      "note": "",
      "rb": "",
@@ -6545,9 +6545,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-24",
+     "upd": "2026-12-26",
      "type": "Back",
      "loc": "Torso",
      "det": "",
@@ -7967,9 +7967,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-22",
+     "upd": "2026-12-26",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
@@ -8548,9 +8548,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-23",
+     "upd": "2026-12-26",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Soreness",
@@ -8576,9 +8576,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-24",
+     "upd": "2026-12-26",
      "type": "Teeth",
      "loc": "Head",
      "det": "Surgery",
@@ -8695,7 +8695,7 @@
      "loc": "Head",
      "det": "",
      "side": "",
-     "ret": "2026-12-26",
+     "ret": "2026-12-27",
      "end": "",
      "club": "",
      "note": "",
