@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "teams": [
   [
    "ATL",
@@ -748,12 +748,12 @@
     {
      "status": "Out",
      "from": "",
-     "upd": "2026-12-25",
+     "upd": "2026-12-27",
      "type": "Thumb",
      "loc": "Arm",
      "det": "Sprain",
      "side": "Left",
-     "ret": "2026-12-27",
+     "ret": "2026-12-28",
      "end": "",
      "club": "",
      "note": "",
@@ -1342,9 +1342,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-26",
+     "upd": "2026-12-27",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
@@ -3880,9 +3880,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Day-To-Day",
+     "status": "Out",
      "from": "",
-     "upd": "2026-12-26",
+     "upd": "2026-12-27",
      "type": "Groin",
      "loc": "Groin",
      "det": "Strain",
@@ -5456,9 +5456,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-26",
+     "upd": "2026-12-27",
      "type": "Foot",
      "loc": "Leg",
      "det": "",
@@ -8737,9 +8737,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-26",
+     "upd": "2026-12-27",
      "type": "Hamstring",
      "loc": "Leg",
      "det": "Soreness",
@@ -8913,7 +8913,7 @@
      "det": "Soreness",
      "side": "Left",
      "ret": "2026-12-27",
-     "end": "",
+     "end": "2026-12-26",
      "club": "",
      "note": "",
      "rb": "",
@@ -8995,7 +8995,7 @@
      "type": "Hip",
      "loc": "Torso",
      "det": "Soreness",
-     "side": "Right",
+     "side": "Left",
      "ret": "2026-12-27",
      "end": "",
      "club": "",
