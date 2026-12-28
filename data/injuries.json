@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "teams": [
   [
    "ATL",
@@ -249,7 +249,7 @@
     {
      "status": "Out",
      "from": "",
-     "upd": "2026-12-15",
+     "upd": "2026-12-28",
      "type": "Calf",
      "loc": "Leg",
      "det": "Strain",
@@ -277,7 +277,7 @@
     {
      "status": "Out",
      "from": "",
-     "upd": "2026-12-16",
+     "upd": "2026-12-28",
      "type": "Foot",
      "loc": "Leg",
      "det": "Fracture",
@@ -690,7 +690,7 @@
     {
      "status": "Out",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Foot",
      "loc": "Leg",
      "det": "Surgery",
@@ -1049,7 +1049,7 @@
      "loc": "Other",
      "det": "",
      "side": "",
-     "ret": "2027-01-02",
+     "ret": "2027-01-06",
      "end": "",
      "club": "",
      "note": "הודיע על הפסקה מכדורסל כדי לטפל בבריאות.",
@@ -1361,9 +1361,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
@@ -1427,9 +1427,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Heel",
      "loc": "Leg",
      "det": "",
@@ -1493,9 +1493,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Illness",
      "loc": "Other",
      "det": "",
@@ -2029,9 +2029,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Hamstring",
      "loc": "Leg",
      "det": "Strain",
@@ -2076,9 +2076,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Achilles",
      "loc": "Leg",
      "det": "",
@@ -2953,9 +2953,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Rest",
      "loc": "Other",
      "det": "",
@@ -3937,9 +3937,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Groin",
      "loc": "Groin",
      "det": "Strain",
@@ -4031,9 +4031,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Knee",
      "loc": "Leg",
      "det": "",
@@ -4500,7 +4500,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-28",
      "type": "Quadriceps",
@@ -5267,9 +5267,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
@@ -5551,9 +5551,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Foot",
      "loc": "Leg",
      "det": "",
@@ -6172,9 +6172,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Groin",
      "loc": "Groin",
      "det": "Soreness",
@@ -6611,7 +6611,7 @@
      "loc": "Leg",
      "det": "Sprain",
      "side": "Right",
-     "ret": "2026-12-27",
+     "ret": "2026-12-28",
      "end": "",
      "club": "",
      "note": "",
@@ -6988,7 +6988,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-28",
      "type": "Hip",
@@ -7063,9 +7063,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
@@ -8588,7 +8588,7 @@
      "loc": "Leg",
      "det": "",
      "side": "Left",
-     "ret": "2026-12-27",
+     "ret": "2026-12-29",
      "end": "",
      "club": "",
      "note": "",
@@ -8749,9 +8749,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Back",
      "loc": "Torso",
      "det": "",
@@ -8852,9 +8852,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-26",
+     "upd": "2026-12-28",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Soreness",
@@ -9048,9 +9048,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Sprain",
@@ -9104,9 +9104,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-26",
+     "upd": "2026-12-28",
      "type": "Finger",
      "loc": "Arm",
      "det": "Fracture",
@@ -9188,9 +9188,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Personal",
      "loc": "Other",
      "det": "",
@@ -9216,9 +9216,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Knee",
      "loc": "Leg",
      "det": "Tendinitis",
@@ -9244,9 +9244,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Knee",
      "loc": "Leg",
      "det": "Sprain",
@@ -9272,9 +9272,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Ankle",
      "loc": "Leg",
      "det": "Soreness",
@@ -9300,9 +9300,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Personal",
      "loc": "Other",
      "det": "",
@@ -9328,7 +9328,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-28",
      "type": "Foot",
@@ -9356,7 +9356,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-28",
      "type": "Back",
@@ -9412,9 +9412,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-27",
+     "upd": "2026-12-28",
      "type": "Illness",
      "loc": "Other",
      "det": "",
@@ -9454,6 +9454,34 @@
      "rb": "",
      "src": "ESPN",
      "ret0": "2026-12-30",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "4838721",
+   "n": "Tyler Nickel",
+   "team": "NY",
+   "pos": "F",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-28",
+     "type": "Hamstring",
+     "loc": "Leg",
+     "det": "",
+     "side": "Left",
+     "ret": "2026-12-29",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-29",
      "club_en": "",
      "note_en": "",
      "rb_en": ""
