@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "teams": [
   [
    "ATL",
@@ -898,7 +898,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-29",
      "type": "Knee",
@@ -2029,9 +2029,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-28",
+     "upd": "2026-12-29",
      "type": "Hamstring",
      "loc": "Leg",
      "det": "Strain",
@@ -3405,7 +3405,7 @@
      "loc": "Leg",
      "det": "Sprain",
      "side": "Left",
-     "ret": "2026-12-30",
+     "ret": "2027-01-05",
      "end": "",
      "club": "",
      "note": "",
@@ -5107,9 +5107,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-28",
+     "upd": "2026-12-29",
      "type": "Rest",
      "loc": "Other",
      "det": "",
@@ -6226,7 +6226,7 @@
      "loc": "Leg",
      "det": "Strain",
      "side": "Right",
-     "ret": "2027-01-02",
+     "ret": "2027-01-05",
      "end": "",
      "club": "",
      "note": "",
@@ -7042,7 +7042,7 @@
      "loc": "Leg",
      "det": "Sprain",
      "side": "Left",
-     "ret": "2027-01-03",
+     "ret": "2027-01-05",
      "end": "",
      "club": "",
      "note": "",
@@ -7230,7 +7230,7 @@
      "loc": "Groin",
      "det": "Strain",
      "side": "Right",
-     "ret": "2026-12-28",
+     "ret": "2026-12-31",
      "end": "",
      "club": "",
      "note": "",
@@ -8209,7 +8209,7 @@
     {
      "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-28",
+     "upd": "2026-12-29",
      "type": "Foot",
      "loc": "Leg",
      "det": "",
@@ -8462,9 +8462,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-28",
+     "upd": "2026-12-29",
      "type": "Rest",
      "loc": "Other",
      "det": "",
@@ -9555,7 +9555,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-29",
      "type": "Back",
@@ -9586,6 +9586,34 @@
      "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-28",
+     "type": "Illness",
+     "loc": "Other",
+     "det": "",
+     "side": "",
+     "ret": "2026-12-29",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-29",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "4066650",
+   "n": "Zach Collins",
+   "team": "CHI",
+   "pos": "F",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-29",
      "type": "Illness",
      "loc": "Other",
      "det": "",
