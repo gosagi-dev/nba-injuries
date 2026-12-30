@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "teams": [
   [
    "ATL",
@@ -2659,7 +2659,7 @@
     {
      "status": "Out",
      "from": "",
-     "upd": "2026-12-15",
+     "upd": "2026-12-30",
      "type": "Hamstring",
      "loc": "Leg",
      "det": "Strain",
@@ -2790,9 +2790,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-29",
+     "upd": "2026-12-30",
      "type": "Hamstring",
      "loc": "Leg",
      "det": "",
@@ -3608,6 +3608,25 @@
    "he": "",
    "inj": [
     {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-30",
+     "type": "Foot",
+     "loc": "Leg",
+     "det": "",
+     "side": "Right",
+     "ret": "2026-12-30",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-30",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    },
+    {
      "status": "Suspension",
      "from": "",
      "upd": "2026-11-29",
@@ -3778,7 +3797,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-30",
      "type": "Thigh",
@@ -7026,9 +7045,9 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-29",
+     "upd": "2026-12-30",
      "type": "Hip",
      "loc": "Torso",
      "det": "Bruise",
@@ -8723,7 +8742,7 @@
      "loc": "Leg",
      "det": "",
      "side": "Left",
-     "ret": "2026-12-29",
+     "ret": "2026-12-31",
      "end": "",
      "club": "",
      "note": "",
@@ -9491,7 +9510,7 @@
    "he": "",
    "inj": [
     {
-     "status": "Out",
+     "status": "Day-To-Day",
      "from": "",
      "upd": "2026-12-30",
      "type": "Back",
@@ -9610,7 +9629,7 @@
      "loc": "Leg",
      "det": "",
      "side": "Left",
-     "ret": "2026-12-29",
+     "ret": "2027-01-01",
      "end": "",
      "club": "",
      "note": "",
@@ -9869,6 +9888,90 @@
      "rb": "",
      "src": "ESPN",
      "ret0": "2026-12-30",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "5041939",
+   "n": "Cooper Flagg",
+   "team": "DAL",
+   "pos": "F",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-30",
+     "type": "Arm",
+     "loc": "Arm",
+     "det": "Not Specified",
+     "side": "Right",
+     "ret": "2027-01-01",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2027-01-01",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "5037878",
+   "n": "Ugonna Onyenso",
+   "team": "DET",
+   "pos": "C",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-30",
+     "type": "Knee",
+     "loc": "Leg",
+     "det": "",
+     "side": "",
+     "ret": "2026-12-31",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-31",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "4706557",
+   "n": "Chris Youngblood",
+   "team": "POR",
+   "pos": "G",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-30",
+     "type": "Ankle",
+     "loc": "Leg",
+     "det": "",
+     "side": "Right",
+     "ret": "2026-12-31",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-31",
      "club_en": "",
      "note_en": "",
      "rb_en": ""
