@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "teams": [
   [
    "ATL",
@@ -690,7 +690,7 @@
     {
      "status": "Out",
      "from": "",
-     "upd": "2026-12-30",
+     "upd": "2026-12-31",
      "type": "Foot",
      "loc": "Leg",
      "det": "Surgery",
@@ -1153,6 +1153,25 @@
    "pos": "G",
    "he": "",
    "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-31",
+     "type": "Hamstring",
+     "loc": "Leg",
+     "det": "",
+     "side": "Left",
+     "ret": "2026-12-31",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2026-12-31",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    },
     {
      "status": "Day-To-Day",
      "from": "",
@@ -10018,10 +10037,10 @@
     {
      "status": "Day-To-Day",
      "from": "",
-     "upd": "2026-12-30",
+     "upd": "2026-12-31",
      "type": "Arm",
      "loc": "Arm",
-     "det": "Not Specified",
+     "det": "Strain",
      "side": "Right",
      "ret": "2027-01-01",
      "end": "",
@@ -10282,6 +10301,118 @@
      "rb": "",
      "src": "ESPN",
      "ret0": "2027-01-01",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "4066218",
+   "n": "Grant Williams",
+   "team": "CHA",
+   "pos": "F",
+   "he": "",
+   "inj": [
+    {
+     "status": "Out",
+     "from": "",
+     "upd": "2026-12-31",
+     "type": "Personal",
+     "loc": "Other",
+     "det": "",
+     "side": "",
+     "ret": "2027-01-02",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2027-01-02",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "5105555",
+   "n": "Tobe Awaka",
+   "team": "CHI",
+   "pos": "F",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-31",
+     "type": "Shoulder",
+     "loc": "Arm",
+     "det": "Sprain",
+     "side": "Right",
+     "ret": "2027-01-01",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2027-01-01",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "4590360",
+   "n": "Chucky Hepburn",
+   "team": "UTAH",
+   "pos": "G",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-31",
+     "type": "Undisclosed",
+     "loc": "Other",
+     "det": "",
+     "side": "",
+     "ret": "2027-01-02",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2027-01-02",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "4433618",
+   "n": "Harrison Ingram",
+   "team": "UTAH",
+   "pos": "F",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2026-12-31",
+     "type": "Undisclosed",
+     "loc": "Other",
+     "det": "",
+     "side": "",
+     "ret": "2027-01-02",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2027-01-02",
      "club_en": "",
      "note_en": "",
      "rb_en": ""
