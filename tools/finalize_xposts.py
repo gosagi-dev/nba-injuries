@@ -1,6 +1,6 @@
 """Clean the per-player X list exported from Chrome ({id: [[MM-DD, handle, text, statusId], ...]})
 into data/xposts.json. Keeps a post only if it names this player (full name, or his surname after his first
-name or a non-name word) and talks about the injury. Run: python3 tools/finalize_xposts.py RAW.json YEAR"""
+name or a non-name word) and talks about the injury. Run: python3 tools/finalize_xposts.py RAW.json YEAR (YEAR is only a fallback)"""
 import json, re, sys, pathlib
 here = pathlib.Path(__file__).resolve().parent.parent
 raw = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding='utf-8')); year = sys.argv[2]
@@ -16,6 +16,14 @@ def names_him(pid, t):
         prev = m.group(1)
         if prev.lower() == first.lower() or not prev[:1].isupper(): return True
     return bool(re.match(re.escape(sur) + r'\b', t))
+import datetime
+def yr(md, sid):  # the year comes from the post's own id (X snowflake), so posts across New Year get the right one
+    try: ts = datetime.datetime.utcfromtimestamp(((int(sid) >> 22) + 1288834974657) / 1000)
+    except ValueError: return year
+    y = ts.year
+    if md[:2] == '12' and ts.month == 1: y -= 1
+    if md[:2] == '01' and ts.month == 12: y += 1
+    return y
 out = {}
 for pid, L in raw.items():
     if pid not in NAME: continue
@@ -27,7 +35,7 @@ for pid, L in raw.items():
             if not seg: continue
             t = seg[0]
         if SKIP.search(t) or not INJ.search(t) or not names_him(pid, t): continue
-        keep.append([f'{year}-{md}', h, t, f'/{h}/status/{sid}'])
+        keep.append([f'{yr(md, sid)}-{md}', h, t, f'/{h}/status/{sid}'])
     if keep: out[pid] = keep
 (here/'data'/'xposts.json').write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 from collections import Counter

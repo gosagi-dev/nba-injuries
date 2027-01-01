@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "teams": [
   [
    "ATL",
@@ -8295,7 +8295,7 @@
      "det": "",
      "side": "",
      "ret": "2027-01-02",
-     "end": "",
+     "end": "2026-12-31",
      "club": "",
      "note": "",
      "rb": "",
@@ -9008,7 +9008,7 @@
      "loc": "Leg",
      "det": "",
      "side": "Left",
-     "ret": "2026-12-31",
+     "ret": "2027-01-03",
      "end": "",
      "club": "",
      "note": "",
@@ -10279,7 +10279,7 @@
      "loc": "Leg",
      "det": "",
      "side": "",
-     "ret": "2026-12-31",
+     "ret": "2027-01-02",
      "end": "",
      "club": "",
      "note": "",
@@ -10307,7 +10307,7 @@
      "loc": "Leg",
      "det": "",
      "side": "Right",
-     "ret": "2026-12-31",
+     "ret": "2027-01-06",
      "end": "",
      "club": "",
      "note": "",
@@ -10811,6 +10811,34 @@
      "loc": "Torso",
      "det": "Soreness",
      "side": "Right",
+     "ret": "2027-01-02",
+     "end": "",
+     "club": "",
+     "note": "",
+     "rb": "",
+     "src": "ESPN",
+     "ret0": "2027-01-02",
+     "club_en": "",
+     "note_en": "",
+     "rb_en": ""
+    }
+   ]
+  },
+  {
+   "id": "5106261",
+   "n": "Ernest Udeh Jr.",
+   "team": "CLE",
+   "pos": "C",
+   "he": "",
+   "inj": [
+    {
+     "status": "Day-To-Day",
+     "from": "",
+     "upd": "2027-01-01",
+     "type": "Personal",
+     "loc": "Other",
+     "det": "",
+     "side": "",
      "ret": "2027-01-02",
      "end": "",
      "club": "",
